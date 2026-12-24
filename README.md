@@ -15,7 +15,9 @@
 - **Fix and retest.** The weakest skill becomes a short exercise, then a new case.
 - **Learn, dashboard and analytics.** Short lessons, progress over time, and a suggested next case.
 
-## The demo has 20 cases
+## This is a demo version
+
+Socrates is a private project for students at IIM Bangalore, so its own repository is private. This repository is a demo version of it: the working app, the lessons and 20 cases.
 
 10 consulting and 10 product management. **The other 683 cases in the library are hidden for demo purposes** and are not in this repository.
 

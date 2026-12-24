@@ -4,7 +4,7 @@ import { CASES_NOTE, REPO_URL } from "@/lib/demo";
 import styles from "./site.module.css";
 
 const questions = [
-  ["Who can sign in?", "Anyone can open this demo as a guest. The full site is a private pilot for IIM Bangalore students."],
+  ["Who can sign in?", "Anyone can open this demo as a guest. The full version is a private project for IIM Bangalore students."],
   ["Which tracks are supported?", `Consulting and Product Management, both with AI interviews. ${CASES_NOTE}`],
   ["Can I use my phone?", "Yes. Speak through your microphone or type your answers from desktop or phone. A larger screen helps when inspecting exhibits."],
   ["Is my voice stored?", "Audio is discarded immediately after transcription. Only the text transcript and performance metrics are kept under your private account."],
