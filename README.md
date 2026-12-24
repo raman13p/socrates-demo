@@ -2,7 +2,7 @@
 
 **An AI interviewer for case-interview practice.** Students talk or type through a business case, sketch their structure on a whiteboard, and get a report on how they reasoned.
 
-**Live demo:** going up shortly on Vercel. Choose "Try the demo", no account needed.
+**Live demo:** https://socrates-demo-theta.vercel.app (choose "Try the demo", no account needed)
 
 ![The interview room](docs/interview.png)
 

@@ -130,7 +130,7 @@ test("sign-out only ends the caller's own session", () => {
 
 test("every route is listed, and the interviewer's voice checks the user before reading anything", () => {
   const routes = appFiles.filter(file => /(^|\/)route\.tsx?$/.test(file)).sort();
-  assert.deepEqual(routes, ["api/auth/[...nextauth]/route.ts", "api/interviews/[sessionId]/voice/route.ts"], "add new routes to this test");
+  assert.deepEqual(routes, ["api/auth/[...nextauth]/route.ts", "api/health/route.ts", "api/interviews/[sessionId]/voice/route.ts"], "add new routes to this test");
   const body = read("src/app/api/interviews/[sessionId]/voice/route.ts").split("export async function GET")[1];
   assertInOrder(body, ["getCurrentUser()", "status: 401", "interviewerLine(user.id", "forStudent(user.id"], "voice route");
 });

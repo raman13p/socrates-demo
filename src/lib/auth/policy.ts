@@ -3,7 +3,7 @@ import { z } from "zod";
 
 export const DEFAULT_ALLOWED_DOMAIN = "iimb.ac.in";
 
-const PUBLIC_PATHS = new Set(["/", "/about", "/privacy", "/terms", "/sign-in"]);
+const PUBLIC_PATHS = new Set(["/api/health", "/", "/about", "/privacy", "/terms", "/sign-in"]);
 const providerSchema = z.enum(["microsoft-entra-id", "google"]);
 const emailSchema = z.email();
 const domainSchema = z.string().regex(/^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)+$/);
