@@ -1,8 +1,10 @@
 # Socrates
 
-**An AI interviewer for case-interview practice.** Students talk or type through a business case, sketch their structure on a whiteboard, and get a report on how they reasoned.
+**A live AI interviewer that acts like your case-prep buddy, with more structure.** Students talk or type through a business case, sketch their structure on a whiteboard, and get a report on how they reasoned.
 
 **Live demo:** https://socrates-demo-theta.vercel.app (choose "Try the demo", no account needed)
+
+> Still being built: what you see here is not the complete version.
 
 ![The interview room](docs/interview.png)
 
@@ -12,8 +14,11 @@
 - **Voice or typing.** Speech in and out, with live transcription.
 - **Whiteboard.** Boxes and arrows, stored in a form the interviewer and the grader can read.
 - **Reports.** Structure, maths, hypotheses and synthesis, next to a worked reference approach once the case is finished.
+- **Metrics after every case.** Numbers such as maths accuracy, hints used, time per stage and share of talking, next to graded skills such as structure and synthesis.
+- **Streaks and standing.** Practice streaks, strengths and trends across cases. Once at least 20 students have enough interviews, strong areas also show a Top 20%, 10%, 5% or 1% band. There is no named leaderboard yet.
+- **Recommendations.** The next case is picked from the student's weakest skills, recent scores and the cases already tried, with a plain reason.
 - **Fix and retest.** The weakest skill becomes a short exercise, then a new case.
-- **Learn, dashboard and analytics.** Short lessons, progress over time, and a suggested next case.
+- **Learn.** Short lessons on frameworks and concepts for consulting and product management.
 
 ## This is a demo version
 
