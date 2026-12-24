@@ -1,0 +1,104 @@
+case_id: iimb-2026-pm-040
+style: candidate-led
+facts:
+  - id: f1
+    stage: clarify
+    text: Decline is not specific to any particular geography
+    topics:
+      - geograph
+      - city
+      - cities
+      - region
+      - where
+  - id: f2
+    stage: clarify
+    text: no recent market changes (new competitors, consumer behavior shifts, seasonality patterns, or regulatory impacts)
+    topics:
+      - compet
+      - season
+      - regulat
+      - market
+      - external
+  - id: f3
+    stage: analysis
+    text: The decline is mainly in order frequency. AOV hasn’t shifted.
+    topics:
+      - frequency
+      - aov
+      - order value
+      - basket
+      - number of orders
+  - id: f4
+    stage: analysis
+    text: The home screen layout was reorganized.
+    topics:
+      - shipped
+      - ship any
+      - ship a
+      - ship something
+      - release
+      - rolled out
+      - rollout
+      - new feature
+      - recent update
+      - app update
+      - any update
+      - product change
+      - app change
+      - change in the app
+      - change to the app
+      - changes in the app
+      - changes to the app
+      - in the app changed
+      - new version
+      - layout
+      - interface
+      - home screen
+      - redesign
+      - design change
+  - id: f5
+    stage: analysis
+    text: add-to-cart dropped mainly for staples.
+    topics:
+      - add to cart
+      - add-to-cart
+      - funnel
+      - which categories
+      - which products
+      - browsing
+  - id: f6
+    stage: analysis
+    text: search use increased 40%
+    topics:
+      - search use
+      - use search
+      - using search
+      - use the search
+      - searching
+      - in-app search
+      - how people find
+exhibits: []
+key_numbers: []
+probes:
+  clarify:
+    - What would you want to know about the metric before looking for causes?
+    - How would you find out where and for whom the problem occurs?
+  structure:
+    - How would you organise the possible causes?
+    - Which steps of the user's journey would you check, and in what order?
+  analysis:
+    - Which possible cause would you test first, and why?
+    - What evidence would rule that cause out?
+  maths:
+    - Which numbers would you compare to confirm your hypothesis?
+    - How would you size the impact of this problem?
+  brainstorm:
+    - What could the team do right away, and what would take longer?
+    - What could go wrong with your preferred fix?
+  synthesis:
+    - How would you explain the cause and your fix to the leadership team?
+    - How would you check that the fix worked?
+synthesis_points:
+  - The six-week sales decline is driven by lower order frequency while AOV remained unchanged, coinciding directly with a home-screen UI redesign.
+  - Higher search usage and falling add-to-cart rates for staples confirm that the redesign disrupted discoverability for daily essential repeat users.
+  - Prioritize re-surface essentials at the top and a personalized usuals rail to quickly restore repeat behavior without sacrificing long-term design entirely.

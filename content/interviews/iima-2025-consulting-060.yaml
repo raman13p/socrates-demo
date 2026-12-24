@@ -1,0 +1,53 @@
+case_id: iima-2025-consulting-060
+facts:
+  - id: f1
+    stage: clarify
+    text: "The client is a pan-India operating E-commerce platform focused on beauty and personal care products. It has an annual revenue of 5000 cr. Its target market is the upper-middle class population, especially women because of its product offerings."
+    topics: ["client", "revenue", "customer"]
+  - id: f2
+    stage: clarify
+    text: "The target company works on a service model, where their AI software generates and offers valuable insights to companies based on their customer interaction calls. They are a young startup with annual revenue of just 5 cr."
+    topics: ["startup", "service", "model"]
+  - id: f3
+    stage: clarify
+    text: "The company wants to improve its backend technology, especially to improve customer relations and support services efficiency. They believe the target firm’s technology and expertise will aid the same."
+    topics: ["objective", "support", "rationale"]
+  - id: f4
+    stage: structure
+    text: "Good question! The client wants the acquired firm to exclusively focus on the parent company’s operations post acquisition."
+    topics: ["exclusive", "operation", "external"]
+  - id: f5
+    stage: maths
+    text: "EBIT of 10%, Effective tax rate of 20%, increase on sales as 5%."
+    topics: ["margin", "tax", "sales"]
+exhibits: []
+key_numbers:
+  - {label: "Asking price", value: "250", unit: "cr", tolerance: 0.05}
+  - {label: "Client sales", value: "5000", unit: "cr", tolerance: 0.05}
+  - {label: "Startup revenue", value: "5", unit: "cr", tolerance: 0.05}
+  - {label: "EBIT margin", value: "10%", unit: "%", tolerance: 0.05}
+  - {label: "Tax rate", value: "20%", unit: "%", tolerance: 0.05}
+  - {label: "Sales lift", value: "5%", unit: "%", tolerance: 0.05}
+  - {label: "Incremental cash flow", value: "15", unit: "cr", tolerance: 0.05}
+  - {label: "Hurdle", value: "20%", unit: "%", tolerance: 0.05}
+  - {label: "Assumed growth", value: "15%", unit: "%", tolerance: 0.05}
+  - {label: "Estimated value", value: "300", unit: "cr", tolerance: 0.05}
+probes:
+  clarify:
+    - "What does the startup do?"
+    - "Why does the buyer want it?"
+  structure:
+    - "How would you value this deal?"
+    - "What changes if the startup serves only the buyer?"
+  analysis:
+    - "How would better service translate into cash?"
+    - "What could undermine the technology advantage?"
+  maths:
+    - "What annual cash flow would you attribute to the deal?"
+    - "How sensitive is the valuation to long-run growth?"
+  synthesis:
+    - "Would you pay the asking price?"
+    - "What protections would you seek?"
+synthesis_points:
+  - "The case values incremental cash flow at 300 cr versus 250 cr asked. Stress-test perpetual growth and the use of lost revenue as a cash cost."
+  - "Verify developer retention, technology durability and integration with product leadership."

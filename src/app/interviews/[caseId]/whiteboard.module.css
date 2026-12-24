@@ -1,0 +1,343 @@
+.wrap {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 0.85rem;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.toolGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.toolBtn {
+  min-height: 34px;
+  padding: 0.28rem 0.65rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.toolBtnActive {
+  background: var(--panel);
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--line));
+}
+
+.statusArea {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.74rem;
+  color: var(--muted);
+}
+
+.statusError {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.contextBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  padding: 0.5rem 0.7rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--line));
+  background: color-mix(in srgb, var(--panel) 80%, var(--surface));
+  font-size: 0.8rem;
+}
+
+.contextLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.contextInput {
+  margin: 0;
+  min-height: 32px;
+  padding: 0.25rem 0.55rem;
+  font-size: 0.8rem;
+  border-radius: 8px;
+  flex: 1;
+  min-width: 8rem;
+  max-width: 16rem;
+}
+
+.viewport {
+  position: relative;
+  flex: 1;
+  min-height: 22rem;
+  overflow: auto;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  background-color: var(--surface);
+  background-image: radial-gradient(color-mix(in srgb, var(--muted) 28%, transparent) 1px, transparent 1px);
+  background-size: 20px 20px;
+  outline: none;
+}
+
+.viewport:focus-visible {
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 45%, transparent);
+}
+
+.canvas {
+  position: relative;
+  user-select: none;
+}
+
+.emptyHint {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  text-align: center;
+  pointer-events: none;
+}
+
+.emptyCard {
+  max-width: 21rem;
+  padding: 1rem 1.2rem;
+  border-radius: var(--radius-sm);
+  border: 1px dashed var(--line);
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+.emptyCard strong {
+  display: block;
+  color: var(--text);
+  margin-bottom: 0.25rem;
+}
+
+.edgesSvg {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.edgeHit {
+  stroke: transparent;
+  stroke-width: 18;
+  pointer-events: stroke;
+  cursor: pointer;
+}
+
+.edgeLine {
+  stroke: var(--muted);
+  stroke-width: 2;
+  pointer-events: none;
+  transition: stroke 120ms ease;
+}
+
+.edgeLineSelected {
+  stroke: var(--accent);
+  stroke-width: 2.5;
+}
+
+.edgeDraft {
+  stroke: var(--accent);
+  stroke-width: 2;
+  stroke-dasharray: 6 4;
+  pointer-events: none;
+}
+
+.edgeLabelBtn {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  max-width: 156px;
+  min-height: 24px;
+  padding: 0.14rem 0.5rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+  z-index: 3;
+}
+
+.edgeLabelSelected {
+  border-color: var(--accent);
+  background: var(--panel);
+  color: var(--accent);
+}
+
+.node {
+  position: absolute;
+  border-radius: 12px;
+  border: 1.5px solid var(--line);
+  background: var(--surface);
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.07);
+  display: flex;
+  flex-direction: column;
+  z-index: 2;
+  transition: border-color 120ms ease, box-shadow 120ms ease;
+}
+
+.node:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.nodeSelected {
+  border-color: var(--accent);
+  box-shadow: 0 6px 20px color-mix(in srgb, var(--accent) 22%, transparent);
+  z-index: 4;
+}
+
+.nodeDropTarget {
+  border-color: var(--accent-2);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-2) 28%, transparent);
+  z-index: 5;
+}
+
+.nodeConnectSource {
+  border-style: dashed;
+  border-color: var(--accent);
+}
+
+.nodeHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.3rem;
+  padding: 0.22rem 0.42rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 65%, transparent);
+  background: color-mix(in srgb, var(--panel) 55%, var(--surface));
+  border-radius: 10px 10px 0 0;
+  cursor: grab;
+  touch-action: none;
+}
+
+.nodeHeader:active {
+  cursor: grabbing;
+}
+
+.nodeGrip {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  text-transform: uppercase;
+  pointer-events: none;
+}
+
+.nodeDelete {
+  width: 22px;
+  height: 22px;
+  min-height: 22px;
+  padding: 0;
+  border-radius: 6px;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nodeDelete:hover {
+  background: color-mix(in srgb, var(--danger) 14%, transparent);
+  color: var(--danger);
+}
+
+.nodeInput {
+  flex: 1;
+  width: 100%;
+  margin: 0;
+  padding: 0.32rem 1.05rem 0.32rem 0.48rem;
+  border: none;
+  border-radius: 0 0 10px 10px;
+  background: transparent;
+  color: var(--text);
+  font-size: 0.82rem;
+  line-height: 1.32;
+  resize: none;
+  user-select: text;
+}
+
+.nodeInput:focus {
+  outline: none;
+  background: color-mix(in srgb, var(--accent) 4%, transparent);
+}
+
+.connector {
+  position: absolute;
+  right: -12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  min-height: 24px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1.5px solid var(--accent);
+  background: var(--surface);
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: crosshair;
+  touch-action: none;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.12);
+  z-index: 6;
+}
+
+.connector:hover,
+.connector:focus-visible {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.hintFooter {
+  font-size: 0.72rem;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+@media (max-width: 480px) {
+  .wrap {
+    padding: 0.65rem;
+  }
+  .toolBtn {
+    font-size: 0.76rem;
+    padding: 0.25rem 0.52rem;
+  }
+  .viewport {
+    min-height: 20rem;
+  }
+}

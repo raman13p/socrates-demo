@@ -1,0 +1,43 @@
+{
+  "name": "socrates",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3210",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "tsx --conditions=react-server --test \"src/**/*.test.ts\"",
+    "eval": "tsx --conditions=react-server scripts/eval.ts",
+    "interview": "tsx --conditions=react-server scripts/interview.ts",
+    "interviews:check": "tsx --conditions=react-server scripts/interviews/check.ts",
+    "llm:routing": "tsx --conditions=react-server scripts/llm-routing.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/deepgram": "^3.1.72",
+    "@ai-sdk/google": "^4.0.148",
+    "ai": "^7.1.15",
+    "next": "16.5.3",
+    "next-auth": "^5.0.0-beta.32",
+    "postgres": "^4.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "tsx": "^4.23.16",
+    "typescript": "^5",
+    "yaml": "^2.9.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

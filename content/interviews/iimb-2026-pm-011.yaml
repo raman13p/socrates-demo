@@ -1,0 +1,37 @@
+case_id: iimb-2026-pm-011
+style: candidate-led
+facts:
+  - id: f1
+    stage: clarify
+    text: There is no competing product. You have to design a new product.
+    topics:
+      - compet
+      - existing
+      - new product
+      - alternative
+exhibits: []
+key_numbers: []
+probes:
+  clarify:
+    - What would you want to know about the goal of this product?
+    - Which limits or context would change your design?
+  structure:
+    - How would you organise your approach to this design?
+    - Which user groups would you consider, and how would you choose between them?
+  analysis:
+    - What does your chosen user struggle with most today?
+    - How do you know that problem matters more than the others?
+  maths:
+    - Which metric would tell you that the product is working?
+    - How would you estimate how many people would use it?
+  brainstorm:
+    - What is the boldest idea you would consider?
+    - How would you prioritise among your ideas?
+  synthesis:
+    - What would you build first, and why?
+    - What is the biggest risk, and how would you reduce it?
+synthesis_points:
+  - Target adoption among adults aged 60 plus, focusing on the Family Connectors segment to drive initial growth.
+  - Address key usability and privacy pain points through simplified interfaces and adaptive settings.
+  - Prioritize features based on user value versus implementation complexity to maximize impact.
+  - Balance user acquisition with monetization through freemium, subscriptions, and targeted partnerships.

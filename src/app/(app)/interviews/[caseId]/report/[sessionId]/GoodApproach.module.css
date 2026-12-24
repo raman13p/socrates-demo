@@ -1,0 +1,303 @@
+.section {
+  display: grid;
+  gap: var(--md);
+  min-width: 0;
+  scroll-margin-top: 4.5rem;
+}
+
+.header {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.subtitle {
+  margin-top: 0;
+  color: var(--muted);
+  font-size: var(--small);
+}
+
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.summaryPill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.65rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.notice {
+  margin: 0;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--text);
+  font-size: var(--small);
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--md);
+  align-items: start;
+}
+
+.panel {
+  min-width: 0;
+  padding: var(--md);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  display: grid;
+  gap: var(--sm);
+}
+
+.panelTitle {
+  font-size: 1.05rem;
+  color: var(--text);
+}
+
+.panelNote {
+  margin: 0;
+  font-size: var(--small);
+  color: var(--muted);
+}
+
+.treeRoot,
+.treeBranch {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.treeBranch {
+  margin-top: 0.35rem;
+  margin-left: 0.5rem;
+  padding-left: 0.85rem;
+  border-left: 2px solid var(--line);
+}
+
+.treeItem {
+  min-width: 0;
+}
+
+.nodeRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.3rem 0.5rem;
+  padding: 0.35rem 0.55rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--surface-elevated) 75%, var(--background));
+  min-width: 0;
+}
+
+.nodeCovered {
+  border-color: color-mix(in srgb, var(--success) 38%, var(--line));
+  background: color-mix(in srgb, var(--success) 9%, var(--surface));
+}
+
+.nodeMissed {
+  border-color: color-mix(in srgb, var(--warning) 42%, var(--line));
+  background: color-mix(in srgb, var(--warning) 9%, var(--surface));
+}
+
+.edgeLabel {
+  font-size: 0.78rem;
+  color: var(--muted);
+  padding: 0.05rem 0.4rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.nodeLabel {
+  font-weight: 500;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.nodeNote {
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-left: auto;
+  padding: 0.1rem 0.5rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.76rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.badgeCovered {
+  color: var(--success);
+  background: color-mix(in srgb, var(--success) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--success) 32%, transparent);
+}
+
+.badgeMissed {
+  color: var(--warning);
+  background: color-mix(in srgb, var(--warning) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--warning) 35%, transparent);
+}
+
+.badgeExtra {
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 32%, transparent);
+}
+
+.badgeLink {
+  color: inherit;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.badgeLink:focus-visible,
+.quoteLink a:focus-visible,
+.extraLink:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+.looseBlock {
+  display: grid;
+  gap: 0.35rem;
+  padding-top: 0.35rem;
+  border-top: 1px solid var(--line);
+}
+
+.looseHeading {
+  margin: 0;
+  font-size: var(--small);
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.looseList {
+  list-style: disc;
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.25rem;
+}
+
+.looseItem {
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.quote {
+  margin: 0;
+  padding: 0.75rem 0.9rem;
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  background: color-mix(in srgb, var(--panel) 55%, var(--surface));
+  color: var(--text);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.quoteLink {
+  margin: 0;
+  font-size: var(--small);
+}
+
+.empty {
+  margin: 0;
+  font-size: var(--small);
+  color: var(--muted);
+}
+
+.extras {
+  padding: var(--md);
+  border-radius: var(--radius-sm);
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--line));
+  background: color-mix(in srgb, var(--panel) 45%, var(--surface));
+  display: grid;
+  gap: var(--sm);
+}
+
+.extrasList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.extraItem {
+  padding: 0.6rem 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  display: grid;
+  gap: 0.25rem;
+}
+
+.extraHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 0.75rem;
+}
+
+.extraLabel {
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.extraLink {
+  font-size: var(--small);
+  white-space: nowrap;
+}
+
+.extraQuote {
+  margin: 0;
+  font-size: var(--small);
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 760px) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .panel,
+  .extras {
+    padding: var(--sm);
+  }
+
+  .treeBranch {
+    margin-left: 0.35rem;
+    padding-left: 0.6rem;
+  }
+
+  .badge {
+    margin-left: 0;
+  }
+}

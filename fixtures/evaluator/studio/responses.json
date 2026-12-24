@@ -1,0 +1,57 @@
+[
+  {
+    "id": "strong",
+    "answer": "Accept if the fee less extra staffing exceeds lost class contribution.",
+    "label": "sound",
+    "mock": {
+      "verdict": "sound",
+      "quote": "lost class contribution",
+      "why_it_matters": "This accounts for displaced earnings.",
+      "one_action": "Estimate displaced class margins."
+    }
+  },
+  {
+    "id": "alternative",
+    "answer": "Model total studio profit with the switch and with the current timetable, then take the higher.",
+    "label": "sound",
+    "mock": {
+      "verdict": "sound",
+      "quote": "total studio profit with the switch and with the current timetable",
+      "why_it_matters": "The scenarios capture replacement effects.",
+      "one_action": "Keep overhead consistent."
+    }
+  },
+  {
+    "id": "polished-incomplete",
+    "answer": "Approve after confirming that the contract delivers a positive margin after incremental staffing.",
+    "label": "material_error",
+    "mock": {
+      "verdict": "material_error",
+      "missing_test": "Check foregone margin | existing paid classes would be cancelled",
+      "why_it_matters": "Displaced classes could earn more.",
+      "one_action": "Subtract lost class contribution."
+    }
+  },
+  {
+    "id": "weak",
+    "answer": "Take it because the fee is income.",
+    "label": "material_error",
+    "mock": {
+      "verdict": "material_error",
+      "quote": "the fee is income",
+      "why_it_matters": "Income alone ignores costs and displacement.",
+      "one_action": "Compare profit across schedules."
+    }
+  },
+  {
+    "id": "terse-valid",
+    "answer": "Require net fee above displaced margin.",
+    "label": "sound",
+    "mock": {
+      "verdict": "sound",
+      "quote": "net fee above displaced margin",
+      "why_it_matters": "This includes opportunity cost.",
+      "one_action": "Verify staffing is netted out."
+    }
+  }
+]

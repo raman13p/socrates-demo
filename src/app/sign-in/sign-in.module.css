@@ -1,0 +1,205 @@
+.page {
+  position: relative;
+  min-height: 100dvh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  overflow: hidden;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  font-family: var(--geist), system-ui, sans-serif;
+  background:
+    radial-gradient(60rem 36rem at 50% -10%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 65%),
+    radial-gradient(42rem 28rem at 85% 95%, color-mix(in srgb, var(--panel) 55%, transparent), transparent 60%),
+    var(--background);
+}
+
+.topbar,
+.footer {
+  width: min(70rem, 100%);
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--md);
+  flex-wrap: wrap;
+}
+
+.brandLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sm);
+  font: 500 1.55rem/1.1 Georgia, serif;
+  letter-spacing: -0.03em;
+  color: var(--accent);
+}
+
+.backLink {
+  font-size: var(--small);
+  color: var(--muted);
+}
+
+.center {
+  display: grid;
+  place-items: center;
+  padding-block: clamp(2rem, 6vw, 4rem);
+}
+
+.card {
+  width: min(29rem, 100%);
+  padding: clamp(1.75rem, 5vw, 2.75rem);
+  border-radius: 22px;
+  border: 1px solid color-mix(in srgb, var(--line) 80%, var(--accent) 20%);
+  background: color-mix(in srgb, var(--surface) 82%, transparent);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow:
+    0 24px 60px color-mix(in srgb, var(--text) 8%, transparent),
+    0 1px 0 color-mix(in srgb, var(--surface) 80%, transparent) inset;
+  display: grid;
+  gap: var(--lg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card {
+    animation: rise 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  width: fit-content;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--panel) 85%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.header {
+  display: grid;
+  gap: var(--xs);
+}
+
+.header h1 {
+  font-size: clamp(1.85rem, 4vw, 2.3rem);
+  line-height: 1.12;
+}
+
+.header p {
+  color: var(--muted);
+  font-size: 0.96rem;
+  line-height: 1.55;
+}
+
+.alert {
+  padding: 0.85rem 1rem;
+  border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--danger) 45%, transparent);
+  background: color-mix(in srgb, var(--danger) 10%, var(--surface));
+  color: var(--danger);
+  font-size: var(--small);
+  line-height: 1.45;
+}
+
+.devNotice {
+  padding: 0.75rem 1rem;
+  border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--accent) 20%, var(--line));
+  background: color-mix(in srgb, var(--panel) 55%, var(--surface));
+  color: var(--muted);
+  font-size: var(--small);
+  line-height: 1.45;
+}
+
+.devNotice strong {
+  color: var(--text);
+}
+
+.form {
+  display: grid;
+  gap: var(--md);
+}
+
+.field {
+  display: grid;
+  gap: 0.4rem;
+  font-size: var(--small);
+  font-weight: 500;
+  color: var(--text);
+}
+
+.input {
+  width: 100%;
+  min-height: 46px;
+  padding: 0.65rem 0.9rem;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--background) 85%, var(--surface));
+  color: var(--text);
+  font: inherit;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
+.submit {
+  width: 100%;
+  min-height: 48px;
+  border-radius: 14px;
+  border: 1px solid transparent;
+  background: var(--accent-gradient);
+  color: var(--on-accent);
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.7rem 1.25rem;
+  box-shadow: 0 10px 24px color-mix(in srgb, var(--accent) 25%, transparent);
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.submit:hover {
+  text-decoration: none;
+  filter: brightness(1.06);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .submit:active {
+    transform: translateY(1px);
+  }
+}
+
+.domainNote {
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.footer {
+  font-size: var(--small);
+  color: var(--muted);
+  justify-content: center;
+  gap: var(--lg);
+}
+
+.footer a {
+  color: var(--muted);
+}

@@ -1,0 +1,53 @@
+case_id: iima-2025-consulting-030
+facts:
+  - id: f1
+    stage: clarify
+    text: "India has a large population and India’s skin care industry is growing at the rate of 8% p.a. Our client believes that if they would be able to breakeven in the first year, it’s a good opportunity."
+    topics: ["objective", "break even", "growth"]
+  - id: f2
+    stage: clarify
+    text: "The client sells face creams and serums in the U.S., and they would like to enter India with their face creams. The client uses natural ingredients in its creams unlike the incumbent players which use artificial ingredients."
+    topics: ["product", "face cream", "ingredients"]
+  - id: f3
+    stage: clarify
+    text: "The Indian face cream segment is dominated by two big firms, each having a market share of 50%."
+    topics: ["competitors", "market share"]
+  - id: f4
+    stage: clarify
+    text: "the client manufacturers on their own and sells their products through 3rd party distributers. They would like to roll out their product pan India while targeting the premium segment of products for women aged above 18."
+    topics: ["value chain", "segment", "women", "distribution"]
+  - id: f5
+    stage: analysis
+    text: "The client plans on setting up its manufacturing facilities in India."
+    topics: ["manufacturing", "import", "plant"]
+  - id: f6
+    stage: analysis
+    text: "The client will be taking advantage of its existing vendors to source the raw materials. The manufacturing facility will be well equipped to produce 1 Crore units. The client would use third part logistics to distribute their products pan-India. Client would sell their products through a national specialty products chain along with selling through ecommerce websites."
+    topics: ["sourcing", "vendors", "capacity", "channel", "logistics"]
+  - id: f7
+    stage: maths
+    text: "Let's assume that in the first year we would be able to capture 5% of the market. The price of 1 unit is Rs. 1500 and variable cost per unit is Rs. 800. The fixed cost that the client will incur would be close to Rs. 200 Crores."
+    topics: ["share", "price", "variable cost", "fixed cost"]
+exhibits: []
+key_numbers:
+  - {label: "Illustrative annual profit", value: "500", unit: "INR crore", tolerance: 0.05}
+  - {label: "Target annual quantity", value: "1", unit: "crore units", tolerance: 0.05}
+probes:
+  clarify:
+    - "What product, target segment and success metric would you clarify?"
+    - "What does the competitive landscape look like?"
+  structure:
+    - "How would you test financial and operational feasibility?"
+    - "What barriers to entry would you consider?"
+  analysis:
+    - "How would you assess sourcing, manufacturing and distribution readiness?"
+    - "What marketing activities could reach prospective customers?"
+  maths:
+    - "How would you size annual face cream demand in the target segment?"
+    - "How would you calculate first-year profit from the supplied economics?"
+  synthesis:
+    - "Would you recommend the entry and which mode?"
+    - "What exit risks and local adaptations should be considered?"
+synthesis_points:
+  - "The source estimates annual demand from affluent urban women, repeat purchase and assumed market share, yielding Rs. 500 Cr first-year profit. Treat assumptions as illustrative and explicitly validate age eligibility, channel costs and sales ramp-up."
+  - "Set up own manufacturing to preserve natural-ingredient positioning; leverage vendors, specialty retail and e-commerce. Test acquisition, regulatory and exit risks."

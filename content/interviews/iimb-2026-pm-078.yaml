@@ -1,0 +1,68 @@
+case_id: iimb-2026-pm-078
+style: candidate-led
+facts:
+  - id: f1
+    stage: clarify
+    text: You can consider the global population, and both modes of search are acceptable.
+    topics:
+      - global
+      - country
+      - geograph
+      - mobile
+      - desktop
+      - device
+  - id: f2
+    stage: clarify
+    text: Google's search market share is 90% (assumed and accepted).
+    topics:
+      - market share
+      - bing
+      - other search
+  - id: f3
+    stage: analysis
+    text: we have actually observed an average drop of 10% per user for our search engine in recent times because of many more AI tools in the market.
+    topics:
+      - ai tool
+      - ai search
+      - ai-powered
+      - ai chat
+      - ai assistant
+      - impact of ai
+      - effect of ai
+      - chatgpt
+      - recent trend
+      - drop
+      - declin
+exhibits: []
+key_numbers:
+  - label: Market share
+    value: 90%
+    unit: percentage
+    tolerance: 0.05
+  - label: Final estimate
+    value: "200"
+    unit: K queries per second
+    tolerance: 0.05
+probes:
+  clarify:
+    - What would you want to pin down before estimating?
+    - What will you include and leave out?
+  structure:
+    - How would you break this number into parts?
+    - Would you work from demand, from supply or from both?
+  analysis:
+    - Which assumption matters most to your answer?
+    - How would you justify that assumption?
+  maths:
+    - Can you take me through your calculation step by step?
+    - Does your result pass a sanity check?
+  brainstorm:
+    - What have you left out that could change the answer?
+    - How else could you estimate the same number?
+  synthesis:
+    - What is your final estimate, and how confident are you?
+    - What would you check first to improve it?
+synthesis_points:
+  - The top-down guesstimate starts from global population, removing China and applying internet penetration and market share.
+  - User segmentation splits the base into power, casual, and occasional users with distinct daily query rates to total nineteen billion queries per day.
+  - Adjusting for a ten percent drop due to AI search tools brings the final throughput to two hundred thousand queries per second.

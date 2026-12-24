@@ -1,0 +1,62 @@
+case_id: iima-2025-consulting-038
+facts:
+  - id: f1
+    stage: clarify
+    text: "The client is from Sweden and this will be their first product in India, specifically in UP."
+    topics: ["client", "origin", "experience"]
+  - id: f2
+    stage: clarify
+    text: "The client’s product is of standard dimensions used across by the competitors as well. It can feed a cow for 30 days, same as the competitors’ product. However, Experiments have shown that cows that have been fed on our product shows an increase in milk production by 6 liters over 10 days and have a shinier coat."
+    topics: ["product", "pack", "duration", "experiment"]
+  - id: f3
+    stage: clarify
+    text: "For now, you can think of pricing it to make profits."
+    topics: ["objective", "profit"]
+  - id: f4
+    stage: analysis
+    text: "we will be manufacturing in India, but last mile connectivity is still a cost guzzler, the final cost for a bag of cow feed is Rs 1000."
+    topics: ["cost", "manufacturing", "transport"]
+  - id: f5
+    stage: analysis
+    text: "for now focus only on the variable cost for this product."
+    topics: ["fixed cost", "research", "scope"]
+  - id: f6
+    stage: maths
+    text: "Yes, about 10%."
+    topics: ["margin", "target"]
+  - id: f7
+    stage: maths
+    text: "The one major player we earlier talked about sells the cow feed at Rs 950 per bag."
+    topics: ["competitor", "price", "benchmark"]
+  - id: f8
+    stage: maths
+    text: "You can assume that cows in India will only be able to give 4 liters of extra milk for the same cow feed, as per the time before the results are seen, you can assume instantaneous results"
+    topics: ["indian cow", "milk", "productivity", "time"]
+  - id: f9
+    stage: maths
+    text: "Sure, it is Rs 50."
+    topics: ["milk price", "litre", "liter"]
+exhibits: []
+key_numbers:
+  - {label: "Incremental milk revenue", value: "600", unit: "INR/month", tolerance: 0.05}
+  - {label: "Price ceiling", value: "1550", unit: "INR/bag", tolerance: 0.05}
+  - {label: "Variable cost floor", value: "1000", unit: "INR/bag", tolerance: 0.05}
+probes:
+  clarify:
+    - "What product and customer context would you clarify?"
+    - "What is the pricing objective?"
+  structure:
+    - "How would you triangulate an optimal price?"
+    - "What local market practices should be considered?"
+  analysis:
+    - "Which costs set the minimum viable price?"
+    - "How would you test whether the experimental benefits transfer to Indian cows?"
+  maths:
+    - "How would you calculate the incremental milk revenue over the pack's lifetime?"
+    - "What price range follows from competitor pricing and the target margin?"
+  synthesis:
+    - "What initial price and testing strategy would you recommend?"
+    - "What evidence would cause you to revise the price?"
+synthesis_points:
+  - "Domestic productivity gain is 4 liters per 10 days, yielding 12L/month at Rs 50/liter, or Rs 600 incremental milk revenue. Add the benefit to the competitor's Rs 950 price for a theoretical ceiling of Rs 1550."
+  - "Cost floor is Rs 1000 before fixed-cost recovery; a 10% margin on sales requires slightly above Rs 1100. Pilot alternative prices and adoption. The source diagram contains an inconsistent multiplication; use the transcript's time-based calculation."

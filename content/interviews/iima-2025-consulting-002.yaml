@@ -1,0 +1,79 @@
+case_id: iima-2025-consulting-002
+facts:
+  - id: f1
+    stage: clarify
+    text: "It is a recent phenomenon seen in the last 5 months. We do not have data about the exact drop in profitability."
+    topics: ["timing", "duration", "decline", "magnitude"]
+  - id: f2
+    stage: clarify
+    text: "No, we provide pathological and radiological services."
+    topics: ["services", "tests", "pathology", "radiology"]
+  - id: f3
+    stage: clarify
+    text: "There are 4 centers, one each in the South, West, East, and North areas."
+    topics: ["centres", "centers", "geography"]
+  - id: f4
+    stage: clarify
+    text: "The south center in Colaba, which is our oldest center and contributes 45% of our business is the only center facing this issue."
+    topics: ["colaba", "affected", "location"]
+  - id: f5
+    stage: clarify
+    text: "We have a central laboratory, where samples from each center are sent for testing and reporting. The radiological services are carried out by each center independently."
+    topics: ["lab", "centralized", "operations"]
+  - id: f6
+    stage: structure
+    text: "Revenues have declined. However, costs have remained the same."
+    topics: ["revenue", "cost", "profit"]
+  - id: f7
+    stage: analysis
+    text: "Revenues from the pathological tests have taken a hit."
+    topics: ["stream", "pathology", "test"]
+  - id: f8
+    stage: analysis
+    text: "There has been a decrease in the no. of patient footfalls."
+    topics: ["footfall", "patients", "volume"]
+  - id: f9
+    stage: analysis
+    text: "Yes, the demand has reduced."
+    topics: ["demand", "supply"]
+  - id: f10
+    stage: analysis
+    text: "The patients either visit us at our center or choose the at-home test service, to get the pathological tests done."
+    topics: ["channel", "home", "visits"]
+  - id: f11
+    stage: analysis
+    text: "the reduction in demand has been in the in-center visits."
+    topics: ["channel", "visit", "home"]
+  - id: f12
+    stage: analysis
+    text: "The no. of patient footfalls through direct referrals has reduced."
+    topics: ["referral", "doctor", "source"]
+  - id: f13
+    stage: analysis
+    text: "there are 3 specialty nursing homes in the vicinity, from where we get more than 80% of such patients. There has been a reduction from all these 3 nursing homes."
+    topics: ["nursing", "referral", "concentration"]
+  - id: f14
+    stage: analysis
+    text: "the doctors at these nursing homes have started teleconsultation services on a third-party online platform. The patients prefer to use these services whenever feasible. This has led to a reduction in the physical footfall at the nursing homes. Also, we do not provide services through this platform."
+    topics: ["teleconsultation", "doctor", "online", "platform"]
+exhibits: []
+key_numbers: []
+probes:
+  clarify:
+    - "What information would you seek about the decline and affected centers?"
+    - "How does the chain deliver its services?"
+  structure:
+    - "How would you isolate the profit driver?"
+    - "How would you decompose revenue by service and patient activity?"
+  analysis:
+    - "What demand channels should you investigate?"
+    - "What might explain the change in referrals?"
+  maths:
+    - "How would you estimate the revenue at risk from the affected referral sources?"
+    - "What data would you need to assess lab utilization and recovery potential?"
+  synthesis:
+    - "What actions should the diagnostic chain take?"
+    - "How would you track the effectiveness of these actions?"
+synthesis_points:
+  - "Colaba pathology footfall through direct nursing-home referrals fell after teleconsultation adoption; the chain lacks a presence on the platform. Centralized lab operations explain why a local demand issue is plausible."
+  - "List at-home testing on relevant platforms, diversify referral channels and consider direct online bookings and lab services to other diagnostic providers if capacity permits."

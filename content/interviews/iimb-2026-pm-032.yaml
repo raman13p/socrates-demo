@@ -1,0 +1,96 @@
+case_id: iimb-2026-pm-032
+style: candidate-led
+facts:
+  - id: f1
+    stage: clarify
+    text: The drop in orders has been observed only for BBNow.
+    topics:
+      - standard delivery
+      - other service
+      - overall
+      - only bbnow
+      - all orders
+  - id: f2
+    stage: clarify
+    text: this has been observed in Bangalore, particularly over the last week.
+    topics:
+      - where
+      - city
+      - cities
+      - region
+      - geograph
+      - since when
+      - how long
+      - time period
+  - id: f3
+    stage: analysis
+    text: there haven’t been any app experience changes or major technical updates.
+    topics:
+      - app change
+      - technical
+      - update
+      - bug
+      - interface
+  - id: f4
+    stage: analysis
+    text: Nothing has been flagged from the inventory management side either, so item availability doesn’t seem to be the issue.
+    topics:
+      - inventory
+      - stock
+      - availab
+  - id: f5
+    stage: analysis
+    text: Average delivery times have also remained consistent.
+    topics:
+      - delivery time
+      - late deliver
+      - delivered late
+      - running late
+      - delay
+  - id: f6
+    stage: analysis
+    text: the prices are standardized across both delivery modes.
+    topics:
+      - price
+      - pricing
+      - expensive
+  - id: f7
+    stage: analysis
+    text: A flat rain fee has been applied to all BBNow orders, and that’s significantly increased the cart value
+    topics:
+      - fees
+      - delivery fee
+      - extra fee
+      - new fees
+      - any fees
+      - rain fee
+      - handling fee
+      - charges
+      - delivery charge
+      - extra charge
+      - surcharge
+exhibits: []
+key_numbers: []
+probes:
+  clarify:
+    - What would you want to know about the metric before looking for causes?
+    - How would you find out where and for whom the problem occurs?
+  structure:
+    - How would you organise the possible causes?
+    - Which steps of the user's journey would you check, and in what order?
+  analysis:
+    - Which possible cause would you test first, and why?
+    - What evidence would rule that cause out?
+  maths:
+    - Which numbers would you compare to confirm your hypothesis?
+    - How would you size the impact of this problem?
+  brainstorm:
+    - What could the team do right away, and what would take longer?
+    - What could go wrong with your preferred fix?
+  synthesis:
+    - How would you explain the cause and your fix to the leadership team?
+    - How would you check that the fix worked?
+synthesis_points:
+  - Isolate the order drop to BBNow in Bangalore over the past week while ruling out app bugs, inventory, and delivery time changes.
+  - Identify the root cause as a newly introduced flat rain surcharge that significantly increased cart values for quick delivery.
+  - Mitigate friction by clubbing nearby orders, switching to a capped percentage fee, or offering rain-fee credits for repeat users.

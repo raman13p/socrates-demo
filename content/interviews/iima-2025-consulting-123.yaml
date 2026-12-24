@@ -1,0 +1,62 @@
+case_id: iima-2025-consulting-123
+facts:
+  - id: f1
+    stage: clarify
+    text: "Votes cast through ballot paper have not been considered for the sake of simplicity"
+    topics: ["ballot", "paper", "scope", "evm"]
+  - id: f2
+    stage: structure
+    text: "Avg. Life Expectancy of an Indian ~ 70 Years"
+    topics: ["life expectancy", "age", "population"]
+  - id: f3
+    stage: structure
+    text: "Population as per Age Brackets is 20% for upto 18 years, 70% for 18–60 years and 10% for 60+ Years"
+    topics: ["age", "bracket", "eligible", "voter"]
+  - id: f4
+    stage: maths
+    text: "An average Poll Booth operates for 10 hours daily (8 AM to 6 PM)"
+    topics: ["hour", "booth", "operating", "time"]
+  - id: f5
+    stage: maths
+    text: "# of Election Phases (Days) is assumed to be 5"
+    topics: ["phase", "day", "schedule", "reuse"]
+  - id: f6
+    stage: analysis
+    text: "Depends on population density of a state & political volatility – Bihar needed 7 phases in 2019 Elections v/s Goa which needed 2 phases only"
+    topics: ["state", "phase", "density", "volatility"]
+  - id: f7
+    stage: analysis
+    text: "Valid voter ID expected to be marginally higher in urban areas than rural areas"
+    topics: ["voter id", "urban", "rural", "registration"]
+exhibits: []
+key_numbers:
+  - {label: "Total Indian population", value: "1400", unit: "Mn", tolerance: 0.05}
+  - {label: "Eligible voting population", value: "800", unit: "Mn", tolerance: 0.05}
+  - {label: "Time to cast one vote", value: "4", unit: "mins", tolerance: 0.05}
+  - {label: "Votes per EVM per phase", value: "150", unit: "votes", tolerance: 0.05}
+  - {label: "Election phases", value: "5", unit: "phases", tolerance: 0.05}
+  - {label: "Votes per EVM across election", value: "750", unit: "votes", tolerance: 0.05}
+  - {label: "Base EVMs required at 100% turnout", value: "1.07", unit: "Mn", tolerance: 0.05}
+  - {label: "Buffer stock percentage", value: "10%", unit: "%", tolerance: 0.05}
+  - {label: "Total EVMs with buffer", value: "1.2", unit: "Mn", tolerance: 0.05}
+  - {label: "Actual EVMs needed at 70% turnout", value: "750,000", unit: "EVMs", tolerance: 0.05}
+  - {label: "Implied EVM capacity utilization", value: "62.5%", unit: "%", tolerance: 0.05}
+probes:
+  clarify:
+    - "Should we size EVMs for 100% of registered eligible voters with a reserve buffer, and exclude paper ballots?"
+    - "Can EVMs be redeployed across multiple election phases?"
+  structure:
+    - "How would you estimate India’s eligible registered voting population from total population?"
+    - "How do polling booth hours, voting time per voter, and election phases determine how many voters one EVM can serve?"
+  analysis:
+    - "Why must election planners size machine stock with a buffer rather than assuming exact theoretical utilization?"
+    - "What booth-level operational factors affect the average minutes required to cast a vote?"
+  maths:
+    - "Starting from 1400 Mn people split across rural and urban cohorts, how many eligible voters have valid voter IDs?"
+    - "At 10 operating hours per phase across 5 phases and 4 mins per vote, how many EVMs are needed including a 10% buffer?"
+  synthesis:
+    - "What is your final estimate for EVMs required for the 2024 Lok Sabha elections?"
+    - "How does actual 70% voter turnout change EVM demand and implied capacity utilization?"
+synthesis_points:
+  - "Around 1.2 Mn EVMs are required for 100% turnout capacity across ~800 Mn eligible voters (1.07 Mn base machines at 750 votes per EVM over 5 phases, plus a 10% buffer stock)."
+  - "At typical 70% turnout (~560 Mn voters), effective demand is ~750,000 EVMs, implying roughly 62.5% capacity utilization across the provisioned fleet."

@@ -1,0 +1,54 @@
+case_id: iimb-2026-pm-019
+style: candidate-led
+facts:
+  - id: f1
+    stage: clarify
+    text: you can assume that children can have an account linked to their parents.
+    topics:
+      - account
+      - parent
+      - sign up
+      - linked
+  - id: f2
+    stage: clarify
+    text: You can take kids upto grade 7.
+    topics:
+      - age
+      - grade
+      - how old
+  - id: f3
+    stage: clarify
+    text: The US is currently facing a shortage of bus drivers for many public schools.
+    topics:
+      - school bus
+      - bus driver
+      - buses
+      - bus service
+      - public school
+      - current transport
+      - why now
+exhibits: []
+key_numbers: []
+probes:
+  clarify:
+    - What would you want to know about the goal of this product?
+    - Which limits or context would change your design?
+  structure:
+    - How would you organise your approach to this design?
+    - Which user groups would you consider, and how would you choose between them?
+  analysis:
+    - What does your chosen user struggle with most today?
+    - How do you know that problem matters more than the others?
+  maths:
+    - Which metric would tell you that the product is working?
+    - How would you estimate how many people would use it?
+  brainstorm:
+    - What is the boldest idea you would consider?
+    - How would you prioritise among your ideas?
+  synthesis:
+    - What would you build first, and why?
+    - What is the biggest risk, and how would you reduce it?
+synthesis_points:
+  - Focus the product design on the parent persona and user acquisition for children up to grade 7.
+  - Leverage the current US school bus driver shortage by offering a reliable, parent-linked pooled alternative.
+  - Prioritize parental control and safety notifications as the top feature pillar to build essential trust.

@@ -1,0 +1,75 @@
+case_id: iima-2026-pm-005
+style: candidate-led
+facts:
+  - id: f1
+    stage: clarify
+    text: City plus immediate suburbs - the area a player would realistically serve.
+    topics:
+      - area
+      - suburb
+      - city limits
+      - boundar
+      - geograph
+  - id: f2
+    stage: clarify
+    text: A single dominant player, covering the area on its own.
+    topics:
+      - player
+      - competit
+      - market share
+      - company
+  - id: f3
+    stage: clarify
+    text: Full order-to-doorstep window.
+    topics:
+      - 10 minute
+      - 10-minute
+      - delivery time
+      - window
+      - doorstep
+exhibits: []
+key_numbers:
+  - label: Serviceable area
+    value: "250"
+    unit: sq km
+    tolerance: 0.05
+  - label: Coverage stores
+    value: "28"
+    unit: stores
+    tolerance: 0.05
+  - label: Daily orders
+    value: 42,000
+    unit: orders
+    tolerance: 0.05
+  - label: Throughput stores
+    value: "53"
+    unit: stores
+    tolerance: 0.05
+  - label: Recommended stores
+    value: "65"
+    unit: stores
+    tolerance: 0.05
+probes:
+  clarify:
+    - What would you want to pin down before estimating?
+    - What will you include and leave out?
+  structure:
+    - How would you break this number into parts?
+    - Would you work from demand, from supply or from both?
+  analysis:
+    - Which assumption matters most to your answer?
+    - How would you justify that assumption?
+  maths:
+    - Can you take me through your calculation step by step?
+    - Does your result pass a sanity check?
+  brainstorm:
+    - What have you left out that could change the answer?
+    - How else could you estimate the same number?
+  synthesis:
+    - What is your final estimate, and how confident are you?
+    - What would you check first to improve it?
+synthesis_points:
+  - The network sizing must satisfy both geographic coverage and peak hour throughput, with demand acting as the binding constraint.
+  - Throughput calculations require accounting for demand spikes during peak evening hours rather than assuming flat distribution.
+  - Building strictly to the theoretical minimum of 53 stores leaves zero operational headroom, risking service failure during surges.
+  - A phased rollout targeting 65 stores—starting with the 28 coverage stores and adding density as demand proves out—optimises capital efficiency.

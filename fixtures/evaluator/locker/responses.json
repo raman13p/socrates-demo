@@ -1,0 +1,63 @@
+[
+  {
+    "id": "strong",
+    "answer": "Survey intended pickup times at both sites and count only visits during opening hours.",
+    "label": "sound",
+    "mock": {
+      "verdict": "sound",
+      "quote": "during opening hours",
+      "why_it_matters": "Access limits usable demand.",
+      "one_action": "Compare the resulting totals."
+    },
+    "fabricatedMock": {
+      "verdict": "sound",
+      "quote": "exclude all weekend visits",
+      "why_it_matters": "Access limits usable demand.",
+      "one_action": "Compare the resulting totals."
+    }
+  },
+  {
+    "id": "alternative",
+    "answer": "Offer reservations at both sites with only available slots and compare bookings.",
+    "label": "sound",
+    "mock": {
+      "verdict": "sound",
+      "quote": "only available slots",
+      "why_it_matters": "Bookings test feasible demand directly.",
+      "one_action": "Keep offers identical."
+    }
+  },
+  {
+    "id": "polished-incomplete",
+    "answer": "Rank sites using a weighted index of footfall and local online shopping penetration.",
+    "label": "material_error",
+    "mock": {
+      "verdict": "material_error",
+      "missing_test": "Check pickup times | closes before evening commuters arrive",
+      "why_it_matters": "Potential users may arrive after closing.",
+      "one_action": "Filter demand by pickup time."
+    }
+  },
+  {
+    "id": "weak",
+    "answer": "Pick the mall for higher footfall.",
+    "label": "material_error",
+    "mock": {
+      "verdict": "material_error",
+      "quote": "higher footfall",
+      "why_it_matters": "Traffic can miss the pickup window.",
+      "one_action": "Compare accessible pickups."
+    }
+  },
+  {
+    "id": "terse-valid",
+    "answer": "Compare pickups within opening hours.",
+    "label": "sound",
+    "mock": {
+      "verdict": "sound",
+      "quote": "within opening hours",
+      "why_it_matters": "This counts reachable demand.",
+      "one_action": "Measure at both sites."
+    }
+  }
+]

@@ -1,0 +1,85 @@
+case_id: iima-2025-consulting-063
+facts:
+  - id: f1
+    stage: clarify
+    text: "Our client intends to purchase a majority stake in the team. We do not know if other firms will place a bid for the team or not."
+    topics: ["stake", "control", "ownership"]
+  - id: f2
+    stage: clarify
+    text: "The client has invested in three teams so far all in USA. These include teams in the NBA, the MHB and the MLS which is a soccer league."
+    topics: ["portfolio", "experience", "sport"]
+  - id: f3
+    stage: clarify
+    text: "The client is looking to exit in 5 years."
+    topics: ["exit", "horizon", "hold"]
+  - id: f4
+    stage: clarify
+    text: "The client expects a hurdle rate of 20%."
+    topics: ["return", "hurdle", "rate"]
+  - id: f5
+    stage: structure
+    text: "The team ended up as the runner-up two seasons ago. They have ended up in the 7th place in the last season."
+    topics: ["performance", "results", "season"]
+  - id: f6
+    stage: analysis
+    text: "The current owner is a PE firm, and they want to exit to capitalize on their investment."
+    topics: ["seller", "owner", "exit"]
+  - id: f7
+    stage: analysis
+    text: "The broadcasting deal was for 40,000 crore rupees over 5 years. Merchandise revenue was 115 crore rupees, sponsorships bought in 175 crore rupees and ticket sales bought in a further 10 crores rupees."
+    topics: ["revenue", "rights", "broadcast"]
+  - id: f8
+    stage: analysis
+    text: "They take 50% of the total broadcasting rights."
+    topics: ["bcci", "cut", "split"]
+  - id: f9
+    stage: analysis
+    text: "BCCI takes a fee of 450 Cr, player costs are 50 Cr and you can assume all other costs to add up to 60 crores."
+    topics: ["cost", "fee", "player"]
+  - id: f10
+    stage: maths
+    text: "The team profit has grown by 10% over the previous three years."
+    topics: ["trend", "growth", "history"]
+exhibits:
+  - id: table-1
+    stage: analysis
+    cells:
+      - ["Line item","Value"]
+      - ["Licensing","450 Cr"]
+      - ["Players","50 Cr"]
+      - ["Others","60 Cr"]
+key_numbers:
+  - {label: "Rights contract", value: "40,000", unit: "crore", tolerance: 0.05}
+  - {label: "BCCI share", value: "50%", unit: "%", tolerance: 0.05}
+  - {label: "Broadcasting", value: "400", unit: "Cr", tolerance: 0.05}
+  - {label: "Sponsorship", value: "175", unit: "Cr", tolerance: 0.05}
+  - {label: "Merchandise", value: "115", unit: "Cr", tolerance: 0.05}
+  - {label: "Tickets", value: "10", unit: "Cr", tolerance: 0.05}
+  - {label: "Licensing", value: "450", unit: "Cr", tolerance: 0.05}
+  - {label: "Players", value: "50", unit: "Cr", tolerance: 0.05}
+  - {label: "Other costs", value: "60", unit: "Cr", tolerance: 0.05}
+  - {label: "Revenue", value: "700", unit: "crore", tolerance: 0.05}
+  - {label: "Costs", value: "560", unit: "crore", tolerance: 0.05}
+  - {label: "Gross profit", value: "140", unit: "crore", tolerance: 0.05}
+  - {label: "Hurdle", value: "20%", unit: "%", tolerance: 0.05}
+  - {label: "Growth", value: "10%", unit: "%", tolerance: 0.05}
+  - {label: "Bid ceiling", value: "1400", unit: "crore", tolerance: 0.05}
+probes:
+  clarify:
+    - "What stake does the investor seek?"
+    - "Which return and exit objectives matter?"
+  structure:
+    - "How would you value a franchise?"
+    - "Which income streams depend on match performance?"
+  analysis:
+    - "How would you allocate league rights?"
+    - "What threatens future viewership?"
+  maths:
+    - "What annual profit do the line items imply?"
+    - "How would you translate that into a bid ceiling?"
+  synthesis:
+    - "Would you bid for the team?"
+    - "What would change your maximum offer?"
+synthesis_points:
+  - "Annual profit of 140 crore supports a 1400 crore whole-team ceiling under the case perpetuity assumption."
+  - "Reconcile the finite holding period with exit value and adjust for the stake acquired."

@@ -1,0 +1,144 @@
+case_id: iima-2026-pm-038
+style: candidate-led
+facts:
+  - id: f1
+    stage: clarify
+    text: Good question - they’re mostly driver-initiated.
+    topics:
+      - who is cancel
+      - who cancels
+      - driver
+      - rider or
+      - initiat
+  - id: f2
+    stage: clarify
+    text: Recent, mainly the last couple of weeks.
+    topics:
+      - since when
+      - how long
+      - when did
+      - recent
+      - time period
+      - sudden
+      - gradual
+  - id: f3
+    stage: clarify
+    text: More prevalent in metros, but not limited to one city.
+    topics:
+      - where
+      - city
+      - cities
+      - geograph
+      - region
+      - metro
+  - id: f4
+    stage: clarify
+    text: Both, but more complaints from frequent riders.
+    topics:
+      - which riders
+      - customer type
+      - new or
+      - frequent
+      - segment
+  - id: f5
+    stage: clarify
+    text: Both, so it isn’t platform-specific
+    topics:
+      - platform
+      - ios
+      - android
+  - id: f6
+    stage: clarify
+    text: No change to calculation or reporting.
+    topics:
+      - definition
+      - calculat
+      - measure
+      - reporting
+      - metric
+  - id: f7
+    stage: analysis
+    text: Yes - we rolled out an update letting drivers see the drop-off location before they accept a ride.
+    topics:
+      - shipped
+      - ship any
+      - ship a
+      - ship something
+      - release
+      - rolled out
+      - rollout
+      - new feature
+      - feature
+      - recent update
+      - app update
+      - any update
+      - product change
+      - app change
+      - change in the app
+      - change to the app
+      - changes in the app
+      - changes to the app
+      - in the app changed
+      - new version
+  - id: f8
+    stage: analysis
+    text: Drivers usually cancel after accepting but before reaching the pickup.
+    topics:
+      - at what point
+      - which step
+      - before pickup
+      - after accept
+      - when do
+  - id: f9
+    stage: analysis
+    text: No technical glitches.
+    topics:
+      - bug
+      - glitch
+      - technical
+      - crash
+  - id: f10
+    stage: analysis
+    text: No technical glitches or other pricing/incentive/external changes.
+    topics:
+      - incentive
+      - driver incentive
+      - driver pay
+      - pay
+      - commission
+      - pricing
+      - fare
+  - id: f11
+    stage: analysis
+    text: None that we’re aware of.
+    topics:
+      - competit
+      - regulat
+      - external
+      - strike
+      - weather
+exhibits: []
+key_numbers: []
+probes:
+  clarify:
+    - What would you want to know about the metric before looking for causes?
+    - How would you find out where and for whom the problem occurs?
+  structure:
+    - How would you organise the possible causes?
+    - Which steps of the user's journey would you check, and in what order?
+  analysis:
+    - Which possible cause would you test first, and why?
+    - What evidence would rule that cause out?
+  maths:
+    - Which numbers would you compare to confirm your hypothesis?
+    - How would you size the impact of this problem?
+  brainstorm:
+    - What could the team do right away, and what would take longer?
+    - What could go wrong with your preferred fix?
+  synthesis:
+    - How would you explain the cause and your fix to the leadership team?
+    - How would you check that the fix worked?
+synthesis_points:
+  - The spike in ride cancellations was driven by a recent product update allowing drivers to see drop-off locations before trips.
+  - Drivers were selectively cancelling after acceptance to avoid undesirable destinations with low return demand or traffic.
+  - Recommended solutions include adjusting incentives for low-demand drop-offs, capping cancellations, or modifying feature visibility timing.

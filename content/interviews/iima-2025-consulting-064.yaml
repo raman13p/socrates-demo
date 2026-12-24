@@ -1,0 +1,165 @@
+case_id: iima-2025-consulting-064
+facts:
+  - id: f1
+    stage: clarify
+    text: The company manufactures only one standard product.
+    topics:
+      - product
+      - variant
+      - portfolio
+  - id: f2
+    stage: clarify
+    text: Yes, our competitors are also affected by this increase.
+    topics:
+      - competitor
+      - industry
+      - market
+  - id: f3
+    stage: clarify
+    text: This trend has largely been driven by reviewers from Ahmedabad for the past 1 month. The magnitude is not important for the purpose of this case.
+    topics:
+      - where
+      - when
+      - how long
+      - geograph
+      - region
+      - location
+      - duration
+  - id: f4
+    stage: clarify
+    text: The sales have been rising but the proportion of negative reviews has been rising even faster.
+    topics:
+      - sales
+      - proportion
+      - volume
+  - id: f5
+    stage: analysis
+    text: The pepper spray has significant side effects on stray dogs → negative reviews by dog lovers.
+    topics:
+      - side effect
+      - safety
+      - harm
+      - complaint
+      - content of reviews
+  - id: f6
+    stage: analysis
+    text: Cannot have common pepper spray for humans & dogs
+    topics:
+      - common
+      - same spray
+      - single spray
+  - id: f7
+    stage: analysis
+    text: 2 acquisition options available, one all-stock, another all-cash
+    topics:
+      - acqui
+      - deal
+      - target
+  - id: f8
+    stage: maths
+    text: "Understood. Okay, our client seems interested in acquiring another company so it can launch the dog-specific pepper spray. It has identified two companies: Company A and Company B. The financial benefit to our client will be the same as the total net margin they currently generate. Company A sells 40,000 boxes yearly for Rs 800 per bottle with a 25% net margin. Company A will only accept an all-stock deal. Company B sells 20,000 boxes yearly for Rs 500 per bottle with a 20% net margin. Company B is only willing to accept an all-cash deal. Our client will rely entirely on borrowed cash to pay for this acquisition."
+    topics:
+      - financial
+      - margin
+      - price
+      - boxes
+      - funding
+exhibits:
+  - id: table-1
+    stage: maths
+    cells:
+      - - Company
+        - A
+        - B
+      - - Boxes
+        - 40,000
+        - 20,000
+      - - Bottles per box
+        - "1"
+        - "5"
+      - - Selling price
+        - Rs 800
+        - Rs 500
+      - - Net margin
+        - 25%
+        - 20%
+key_numbers:
+  - label: Acquisition options
+    value: "2"
+    unit: options
+    tolerance: 0.05
+  - label: A bottles per box
+    value: "1"
+    unit: bottles
+    tolerance: 0.05
+  - label: A boxes
+    value: 40,000
+    unit: boxes
+    tolerance: 0.05
+  - label: A selling price
+    value: "800"
+    unit: Rs
+    tolerance: 0.05
+  - label: A margin
+    value: 25%
+    unit: "%"
+    tolerance: 0.05
+  - label: B boxes
+    value: 20,000
+    unit: boxes
+    tolerance: 0.05
+  - label: B selling price
+    value: "500"
+    unit: Rs
+    tolerance: 0.05
+  - label: B margin
+    value: 20%
+    unit: "%"
+    tolerance: 0.05
+  - label: A net margin
+    value: "80"
+    unit: lacs
+    tolerance: 0.05
+  - label: B bottles per box
+    value: "5"
+    unit: bottles
+    tolerance: 0.05
+  - label: A cost of funds
+    value: 12%
+    unit: "%"
+    tolerance: 0.05
+  - label: B debt rate
+    value: 15%
+    unit: "%"
+    tolerance: 0.05
+  - label: Tax rate
+    value: 40%
+    unit: "%"
+    tolerance: 0.05
+  - label: B after-tax cost
+    value: 9%
+    unit: "%"
+    tolerance: 0.05
+probes:
+  clarify:
+    - What would you like to clarify?
+    - Why?
+  structure:
+    - How would you structure your approach?
+    - What might your structure be missing?
+    - Why?
+  analysis:
+    - Which hypothesis would you test first and why?
+    - What evidence supports that claim?
+    - Why?
+  maths:
+    - How would you quantify that?
+    - How would you check that calculation?
+    - Why?
+  synthesis:
+    - What is your conclusion and its strongest supporting evidence?
+    - What evidence supports that claim?
+    - Why?
+synthesis_points:
+  - "Launch a new pepper spray that is safe for use on dogs"
+  - "Acquire company B since the cashflows are greater and the cost of capital is lower (debt- financed) after factoring in the tax implications"

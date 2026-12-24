@@ -1,0 +1,117 @@
+case_id: iima-2026-pm-036
+style: candidate-led
+facts:
+  - id: f1
+    stage: clarify
+    text: Weekly average users completing at least one lesson down 15% over four weeks (usual seasonal dip 3–5%).
+    topics:
+      - metric
+      - engagement
+      - define
+      - how much
+      - how big
+      - season
+      - sudden
+      - gradual
+  - id: f2
+    stage: clarify
+    text: No significant competitor/news changes.
+    topics:
+      - competit
+      - news
+      - press
+      - market
+      - external
+  - id: f3
+    stage: analysis
+    text: Returning US iOS users affected across languages.
+    topics:
+      - segment
+      - which users
+      - who
+      - region
+      - country
+      - platform
+      - android
+      - ios
+      - language
+  - id: f4
+    stage: analysis
+    text: Starts stable, completion down; bugs/performance ruled out.
+    topics:
+      - funnel
+      - start
+      - finish
+      - complet
+      - bug
+      - crash
+      - performance
+      - technical
+  - id: f5
+    stage: analysis
+    text: we increased the proportion of speaking exercises
+    topics:
+      - shipped
+      - ship any
+      - ship a
+      - ship something
+      - release
+      - rolled out
+      - rollout
+      - new feature
+      - feature
+      - recent update
+      - app update
+      - any update
+      - product change
+      - app change
+      - change in the app
+      - change to the app
+      - changes in the app
+      - changes to the app
+      - in the app changed
+      - new version
+      - change in the lesson
+      - change to the lesson
+      - changes in the lesson
+      - changes to the lesson
+      - in the lesson changed
+      - launch anything
+  - id: f6
+    stage: maths
+    text: users drop off the instant a speaking exercise appears.
+    topics:
+      - by exercise
+      - exercise type
+      - type of exercise
+      - which exercise
+      - speaking exercise
+      - drop-off
+      - drop off
+      - abandon
+exhibits: []
+key_numbers: []
+probes:
+  clarify:
+    - What would you want to know about the metric before looking for causes?
+    - How would you find out where and for whom the problem occurs?
+  structure:
+    - How would you organise the possible causes?
+    - Which steps of the user's journey would you check, and in what order?
+  analysis:
+    - Which possible cause would you test first, and why?
+    - What evidence would rule that cause out?
+  maths:
+    - Which numbers would you compare to confirm your hypothesis?
+    - How would you size the impact of this problem?
+  brainstorm:
+    - What could the team do right away, and what would take longer?
+    - What could go wrong with your preferred fix?
+  synthesis:
+    - How would you explain the cause and your fix to the leadership team?
+    - How would you check that the fix worked?
+synthesis_points:
+  - Rule out external factors like seasonality and competitor movements early through targeted questions.
+  - Isolate internal factors by segmenting user cohorts and pinpointing the exact step in the lesson funnel.
+  - Validate the root cause by examining exercise-level drop-offs and contextual user constraints.
+  - Propose targeted product mitigations like a skip or swap option, and validate with an A/B test.

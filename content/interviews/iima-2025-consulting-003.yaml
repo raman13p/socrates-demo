@@ -1,0 +1,118 @@
+case_id: iima-2025-consulting-003
+facts:
+  - id: f1
+    stage: clarify
+    text: South African education provider – post K-12 studies (UG & PG courses primarily)
+    topics:
+      - level
+      - degree
+      - education
+      - program
+  - id: f2
+    stage: clarify
+    text: Target segment is adults between 20-45 years of age
+    topics:
+      - target
+      - age group
+      - customer
+      - student
+      - segment
+  - id: f3
+    stage: clarify
+    text: Present in urban provinces
+    topics:
+      - where
+      - region
+      - geograph
+      - urban
+  - id: f4
+    stage: clarify
+    text: Majorly business-related courses
+    topics:
+      - course
+      - subject
+  - id: f5
+    stage: clarify
+    text: 6 major players in market, we are 3rd in market share
+    topics:
+      - competitor
+      - market
+      - players
+  - id: f6
+    stage: analysis
+    text: The Durban province has suffered more than the rest and the most impact has been on undergraduate courses. Most of our courses are in the business and management domain, almost 80% in fact.
+    topics:
+      - province
+      - affected
+      - breakdown
+  - id: f7
+    stage: analysis
+    text: We have had to reject many applicants as they do not have a higher degree pass which is required for many undergraduate courses.
+    topics:
+      - eligibility
+      - reject
+      - admission
+  - id: f8
+    stage: analysis
+    text: We predominantly advertise through newspaper and TV ads. We feel that our messaging is fine as it is so, please ignore that for now.
+    topics:
+      - marketing
+      - advertis
+exhibits: []
+key_numbers:
+  - label: School level
+    value: "12"
+    unit: grade
+    tolerance: 0.05
+  - label: Minimum age
+    value: "20"
+    unit: years
+    tolerance: 0.05
+  - label: Maximum age
+    value: "45"
+    unit: years
+    tolerance: 0.05
+  - label: Major players
+    value: "6"
+    unit: players
+    tolerance: 0.05
+  - label: Current rank
+    value: "3"
+    unit: rank
+    tolerance: 0.05
+  - label: Decline duration
+    value: "1.5"
+    unit: years
+    tolerance: 0.05
+  - label: Previous rank
+    value: "2"
+    unit: rank
+    tolerance: 0.05
+  - label: Business and management courses
+    value: 80%
+    unit: "%"
+    tolerance: 0.05
+probes:
+  clarify:
+    - What would you like to clarify?
+    - Why?
+  structure:
+    - How would you structure your approach?
+    - What might your structure be missing?
+    - Why?
+  analysis:
+    - Which hypothesis would you test first and why?
+    - What evidence supports that claim?
+    - Why?
+  maths:
+    - How would you quantify that?
+    - How would you check that calculation?
+    - Why?
+  synthesis:
+    - What is your conclusion and its strongest supporting evidence?
+    - What evidence supports that claim?
+    - Why?
+synthesis_points:
+  - "Near term: Include provision of higher certification pass in curriculum"
+  - "Continuous: Invest in marketing through right channels"
+  - "Long term: Innovate basket of offerings"

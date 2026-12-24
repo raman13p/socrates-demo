@@ -1,0 +1,100 @@
+case_id: iimb-2026-pm-043
+style: candidate-led
+facts:
+  - id: f1
+    stage: clarify
+    text: we measure average delivery time per order. We are seeing a rise in the same.
+    topics:
+      - breach
+      - metric
+      - measure
+      - definition
+      - what do you mean
+      - what does it mean
+  - id: f2
+    stage: clarify
+    text: We are seeing about 25% increase in the delivery times.
+    topics:
+      - how much
+      - magnitude
+      - percent
+      - extent
+  - id: f3
+    stage: clarify
+    text: The rise is seen across all categories.
+    topics:
+      - categor
+      - product type
+      - items
+  - id: f4
+    stage: clarify
+    text: We are observing this in few parts of Bangalore. Other regions seem to be doing fine.
+    topics:
+      - region
+      - area
+      - where
+      - location
+      - parts of
+  - id: f5
+    stage: clarify
+    text: We have seen this increase for a month now.
+    topics:
+      - since when
+      - how long
+      - sudden
+      - gradual
+      - time period
+  - id: f6
+    stage: analysis
+    text: The weather is good and there has been no drastic change compared to last month across Bangalore.
+    topics:
+      - weather
+      - rain
+  - id: f7
+    stage: analysis
+    text: The average time from pick-up till delivery per order has gone up.
+    topics:
+      - pick-up
+      - pickup
+      - journey
+      - step
+      - last mile
+      - stage
+  - id: f8
+    stage: analysis
+    text: We came to know that the apartments in these regions do not have a smooth entry process for delivery agents.
+    topics:
+      - apartment
+      - entry
+      - security
+      - guard
+      - apartment gate
+      - society gate
+      - gate security
+      - gates
+      - gated
+exhibits: []
+key_numbers: []
+probes:
+  clarify:
+    - What would you want to know about the metric before looking for causes?
+    - How would you find out where and for whom the problem occurs?
+  structure:
+    - How would you organise the possible causes?
+    - Which steps of the user's journey would you check, and in what order?
+  analysis:
+    - Which possible cause would you test first, and why?
+    - What evidence would rule that cause out?
+  maths:
+    - Which numbers would you compare to confirm your hypothesis?
+    - How would you size the impact of this problem?
+  brainstorm:
+    - What could the team do right away, and what would take longer?
+    - What could go wrong with your preferred fix?
+  synthesis:
+    - How would you explain the cause and your fix to the leadership team?
+    - How would you check that the fix worked?
+synthesis_points:
+  - Rule out external factors and pre-pickup metrics through systematic journey mapping.
+  - Isolate the delay specifically to the post-pickup travel and delivery phase.
+  - Identify apartment security guard entry formalities as the root cause of the ~5-minute delay.

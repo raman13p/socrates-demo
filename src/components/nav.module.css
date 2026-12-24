@@ -1,0 +1,147 @@
+.brandMark {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  display: inline-grid;
+  place-items: center;
+  background: var(--accent-gradient);
+  color: var(--on-accent);
+  flex-shrink: 0;
+  box-shadow: 0 6px 16px color-mix(in srgb, var(--accent) 28%, transparent);
+}
+
+.brandLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--text);
+}
+
+.brandLink:hover {
+  text-decoration: none;
+}
+
+.drawer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  flex: 1;
+  min-height: 0;
+}
+
+.trackBox {
+  display: grid;
+  gap: 0.45rem;
+  padding: 0.65rem;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--panel) 55%, var(--surface));
+  border: 1px solid var(--line);
+}
+
+.trackHeading {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding-inline: 0.2rem;
+}
+
+.trackSwitch {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.25rem;
+  padding: 0.2rem;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--background) 85%, transparent);
+  border: 1px solid var(--line);
+}
+
+.trackBtn {
+  min-height: 34px;
+  padding: 0.3rem 0.5rem;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+  box-shadow: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.trackBtn:hover {
+  text-decoration: none;
+  color: var(--text);
+}
+
+.trackBtnActive {
+  background: var(--surface);
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 24%, var(--line));
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+}
+
+.sectionLabel {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 0.5rem 0.85rem 0.15rem;
+}
+
+.trackDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.account {
+  margin-top: auto;
+  padding: 0.85rem;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--surface) 72%, var(--panel));
+  display: grid;
+  gap: 0.25rem;
+  font-size: var(--small);
+}
+
+.accountName {
+  color: var(--text);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.accountEmail {
+  color: var(--muted);
+  font-size: 0.78rem;
+  overflow-wrap: anywhere;
+}
+
+.signOutForm {
+  margin-top: 0.5rem;
+}
+
+.signOutBtn {
+  width: 100%;
+  min-height: 38px;
+  font-size: 0.82rem;
+}
+
+@media (max-width: 60rem) {
+  .drawer {
+    display: none;
+  }
+  .drawerOpen {
+    display: flex;
+    padding-top: 0.25rem;
+  }
+}

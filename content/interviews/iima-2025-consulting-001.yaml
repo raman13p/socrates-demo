@@ -1,0 +1,75 @@
+case_id: iima-2025-consulting-001
+facts:
+  - id: f1
+    stage: clarify
+    text: "No, the problem is only on the cost side."
+    topics: ["scope", "cost", "revenue"]
+  - id: f2
+    stage: clarify
+    text: "The problem is not limited to one product. In fact, the client is facing the problem across many beer products. Our key competitors, most of which are international players, haven’t really been facing this issue."
+    topics: ["products", "competitors", "industry"]
+  - id: f3
+    stage: structure
+    text: "There are no other cost heads where the client is facing a problem."
+    topics: ["processing", "cost head", "value chain"]
+  - id: f4
+    stage: structure
+    text: "The processing costs seem to be the issue."
+    topics: ["processing", "deviation", "cost"]
+  - id: f5
+    stage: analysis
+    text: "Yes, current capacity utilization is 100%."
+    topics: ["capacity", "utilization", "output"]
+  - id: f6
+    stage: analysis
+    text: "As of now, the client has 3 plants with 3 machines each. Total capacity of each plant is 30,000 bottles."
+    topics: ["plants", "machines", "capacity"]
+  - id: f7
+    stage: analysis
+    text: "Competitors are manufacturing 50,000-80,000 bottles per plant."
+    topics: ["benchmark", "competitors", "output"]
+  - id: f8
+    stage: analysis
+    text: "The difference is due to better efficiency of machines which are primarily imported from China."
+    topics: ["efficiency", "machines", "technology"]
+  - id: f9
+    stage: analysis
+    text: "The cost of the new machines is 1.5 times the normal machine, which is not a challenge for the client to invest and there is no special training needed for the labour force to operate the machine."
+    topics: ["cost", "investment", "training", "access"]
+  - id: f10
+    stage: analysis
+    text: "There is no accessibility problem as well."
+    topics: ["access", "logistics"]
+  - id: f11
+    stage: analysis
+    text: "the Indian government has put restrictions on import of several Chinese products and technology, and this machine is under that list."
+    topics: ["import", "government", "restriction", "political", "legal"]
+  - id: f12
+    stage: maths
+    text: "Advanced machines cost 1.5 times the normal ones and produce twice as much"
+    topics: ["machine", "capacity", "productivity"]
+  - id: f13
+    stage: synthesis
+    text: "we have been made aware of the new machinery quite recently."
+    topics: ["vendor", "authority", "alternatives"]
+exhibits: []
+key_numbers: []
+probes:
+  clarify:
+    - "Is the cost gap limited to any product or competitor group?"
+    - "What objective should the client optimize?"
+  structure:
+    - "How would you break down the cost structure along the value chain?"
+    - "Which cost head would you investigate?"
+  analysis:
+    - "What determines processing costs per bottle?"
+    - "What internal or external barriers could explain a productivity difference?"
+  maths:
+    - "How would you compare unit capacity and investment cost for alternative machines?"
+    - "What inputs are needed to estimate payback?"
+  synthesis:
+    - "What immediate and longer-term actions would you take?"
+    - "What risks would you consider when sourcing equipment?"
+synthesis_points:
+  - "Processing capacity is constrained by inefficient machines despite full utilization. The source attributes the gap to import restrictions, with no financing or training obstacle."
+  - "Seek suppliers in other countries, engage authorities about restrictions and pursue local development or licensed manufacture. Compare throughput, total cost and payback before purchase."

@@ -1,0 +1,67 @@
+case_id: iima-2026-pm-033
+style: interviewer-led
+facts:
+  - id: f1
+    stage: clarify
+    text: Goal paid subscriptions via households.
+    topics:
+      - goal
+      - objective
+      - aim
+      - why
+  - id: f2
+    stage: maths
+    text: JioSaavn individual ₹99/month, duo (2) ₹129/month; Spotify ₹179/month up to 6; YouTube Music ₹189/month up to 6 via Premium.
+    topics:
+      - price
+      - pricing
+      - competitor
+      - benchmark
+      - spotify
+      - youtube
+      - current plan
+exhibits: []
+key_numbers:
+  - label: JioSaavn individual
+    value: "99"
+    unit: ₹/month
+    tolerance: 0.05
+  - label: JioSaavn duo
+    value: "129"
+    unit: ₹/month
+    tolerance: 0.05
+  - label: Spotify family
+    value: "179"
+    unit: ₹/month
+    tolerance: 0.05
+  - label: YouTube Music family
+    value: "189"
+    unit: ₹/month
+    tolerance: 0.05
+  - label: Recommended family price
+    value: "149"
+    unit: ₹/month
+    tolerance: 0.05
+probes:
+  clarify:
+    - What should this plan achieve for the business?
+    - Who would this plan be for?
+  structure:
+    - How would you organise your approach to this launch?
+    - Which decisions have to come first?
+  analysis:
+    - What would make someone choose this plan?
+    - What would customers compare it with?
+  maths:
+    - How would you turn that into a price?
+    - How would you check that the price makes sense?
+  brainstorm:
+    - What else could make the plan more attractive?
+    - How might competitors respond?
+  synthesis:
+    - What would you recommend, and why?
+    - How would you test it before a full launch?
+synthesis_points:
+  - Use competitor-based pricing to position the new family plan against established market alternatives.
+  - Target price-sensitive households in smaller cities by leveraging strong regional content.
+  - Validate price sensitivity and willingness to pay through experiments while avoiding a destructive price war.

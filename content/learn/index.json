@@ -1,0 +1,1472 @@
+[
+  {
+    "slug": "acquisition-due-diligence",
+    "title": "Acquisition due diligence and synergies",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "due-diligence",
+      "cost-benefit",
+      "business-judgement",
+      "quant",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "airline-load-factor",
+    "title": "Airline capacity and load factor",
+    "track": "consulting",
+    "category": "concept",
+    "tags": [
+      "quant",
+      "profit-tree",
+      "break-even",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "amo-employee-performance",
+    "title": "AMO and employee performance",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "hypothesis",
+      "business-judgement",
+      "root-cause-tree",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "asset-management-fee-economics",
+    "title": "Assets under management and fee economics",
+    "track": "consulting",
+    "category": "concept",
+    "tags": [
+      "quant",
+      "profit-tree",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "bank-net-interest-margin",
+    "title": "Bank net interest margin and credit losses",
+    "track": "consulting",
+    "category": "concept",
+    "tags": [
+      "profit-tree",
+      "quant",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "bcg-growth-share-matrix",
+    "title": "BCG growth-share matrix",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "bcg-matrix",
+      "prioritisation",
+      "business-judgement",
+      "quant"
+    ]
+  },
+  {
+    "slug": "case-math-technique",
+    "title": "Communicating and checking case maths",
+    "track": "consulting",
+    "category": "how-to",
+    "tags": [
+      "quant",
+      "estimation",
+      "synthesis"
+    ]
+  },
+  {
+    "slug": "cement-delivered-cost",
+    "title": "Delivered cost and cement economics",
+    "track": "consulting",
+    "category": "concept",
+    "tags": [
+      "unit-economics",
+      "value-chain",
+      "quant",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "clarifying-the-case",
+    "title": "Clarifying the case",
+    "track": "consulting",
+    "category": "how-to",
+    "tags": [
+      "clarifying-questions",
+      "structuring"
+    ]
+  },
+  {
+    "slug": "compound-annual-growth-rate",
+    "title": "Compound annual growth rate (CAGR)",
+    "track": "consulting",
+    "category": "concept",
+    "tags": [
+      "quant",
+      "estimation",
+      "exhibit-reading"
+    ]
+  },
+  {
+    "slug": "consulting-interview-communication",
+    "title": "Communicating in a consulting interview",
+    "track": "consulting",
+    "category": "how-to",
+    "tags": [
+      "clarifying-questions",
+      "structuring",
+      "hypothesis",
+      "synthesis"
+    ]
+  },
+  {
+    "slug": "customer-journey-conversion",
+    "title": "Diagnosing sales conversion through the customer journey",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "customer-journey",
+      "funnel",
+      "quant",
+      "hypothesis",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "demand-elasticity",
+    "title": "Price and cross-price elasticity of demand",
+    "track": "consulting",
+    "category": "concept",
+    "tags": [
+      "quant",
+      "business-judgement",
+      "hypothesis"
+    ]
+  },
+  {
+    "slug": "discounted-cash-flow",
+    "title": "Present value and discounted cash flow",
+    "track": "consulting",
+    "category": "concept",
+    "tags": [
+      "quant",
+      "cost-benefit",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "exhibit-interpretation",
+    "title": "Interpreting case exhibits",
+    "track": "consulting",
+    "category": "how-to",
+    "tags": [
+      "exhibit-reading",
+      "quant",
+      "hypothesis",
+      "synthesis"
+    ]
+  },
+  {
+    "slug": "fmcg-weighted-distribution",
+    "title": "Weighted distribution and shelf availability",
+    "track": "consulting",
+    "category": "concept",
+    "tags": [
+      "quant",
+      "value-chain",
+      "hypothesis",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "four-ms-root-cause",
+    "title": "The 4Ms of process root cause analysis",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "root-cause-tree",
+      "hypothesis",
+      "structuring",
+      "exhibit-reading"
+    ]
+  },
+  {
+    "slug": "four-vs-of-data",
+    "title": "The four dimensions of data",
+    "track": "consulting",
+    "category": "concept",
+    "tags": [
+      "structuring",
+      "business-judgement",
+      "prioritisation",
+      "quant"
+    ]
+  },
+  {
+    "slug": "growth-strategy",
+    "title": "Growth strategy",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "structuring",
+      "creativity",
+      "prioritisation",
+      "customer-journey"
+    ]
+  },
+  {
+    "slug": "hospital-bed-utilisation",
+    "title": "Hospital bed occupancy and patient throughput",
+    "track": "consulting",
+    "category": "concept",
+    "tags": [
+      "quant",
+      "unit-economics",
+      "value-chain",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "hotel-room-economics",
+    "title": "Hotel occupancy, daily rate and RevPAR",
+    "track": "consulting",
+    "category": "concept",
+    "tags": [
+      "quant",
+      "unit-economics",
+      "profit-tree"
+    ]
+  },
+  {
+    "slug": "hypothesis-driven-analysis",
+    "title": "Hypothesis-driven case analysis",
+    "track": "consulting",
+    "category": "how-to",
+    "tags": [
+      "hypothesis",
+      "structuring",
+      "clarifying-questions",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "income-statement-margins",
+    "title": "Gross margin, operating margin and EBITDA",
+    "track": "consulting",
+    "category": "concept",
+    "tags": [
+      "quant",
+      "profit-tree",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "insurance-loss-ratio",
+    "title": "Insurance premiums and loss ratios",
+    "track": "consulting",
+    "category": "concept",
+    "tags": [
+      "profit-tree",
+      "quant",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "market-entry",
+    "title": "Evaluating market entry",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "market-sizing",
+      "porter-five-forces",
+      "business-judgement",
+      "quant"
+    ]
+  },
+  {
+    "slug": "market-sizing",
+    "title": "Market sizing and guesstimates",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "market-sizing",
+      "estimation",
+      "quant",
+      "structuring"
+    ]
+  },
+  {
+    "slug": "marketing-5cs",
+    "title": "The 5Cs of marketing",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "structuring",
+      "business-judgement",
+      "hypothesis",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "marketing-mix-4ps",
+    "title": "The 4Ps of marketing",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "4ps",
+      "business-judgement",
+      "creativity",
+      "structuring"
+    ]
+  },
+  {
+    "slug": "mckinsey-7s",
+    "title": "The McKinsey 7S framework",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "structuring",
+      "business-judgement",
+      "hypothesis",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "mece-issue-trees",
+    "title": "MECE issue trees",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "structuring",
+      "hypothesis",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "new-product-introduction",
+    "title": "Evaluating a new product introduction",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "break-even",
+      "value-chain",
+      "quant",
+      "business-judgement",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "pestel-analysis",
+    "title": "PESTEL analysis",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "structuring",
+      "business-judgement",
+      "hypothesis"
+    ]
+  },
+  {
+    "slug": "porter-five-forces",
+    "title": "Porter's Five Forces",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "porter-five-forces",
+      "business-judgement",
+      "structuring"
+    ]
+  },
+  {
+    "slug": "power-capacity-utilisation",
+    "title": "Power generation capacity and utilisation",
+    "track": "consulting",
+    "category": "concept",
+    "tags": [
+      "quant",
+      "unit-economics",
+      "break-even",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "practice-case-review",
+    "title": "Reviewing practice cases and feedback",
+    "track": "consulting",
+    "category": "how-to",
+    "tags": [
+      "prioritisation",
+      "structuring",
+      "quant",
+      "synthesis"
+    ]
+  },
+  {
+    "slug": "pricing-strategies",
+    "title": "Cost, competition and value-based pricing",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "unit-economics",
+      "break-even",
+      "quant",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "private-equity-investment",
+    "title": "Evaluating a private equity investment",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "due-diligence",
+      "quant",
+      "business-judgement",
+      "hypothesis"
+    ]
+  },
+  {
+    "slug": "process-optimisation",
+    "title": "Process optimisation levers",
+    "track": "consulting",
+    "category": "how-to",
+    "tags": [
+      "value-chain",
+      "cost-benefit",
+      "quant",
+      "creativity",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "profitability-tree",
+    "title": "Profitability trees",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "profit-tree",
+      "value-chain",
+      "structuring",
+      "quant"
+    ]
+  },
+  {
+    "slug": "purchase-barriers-4as",
+    "title": "The 4As of purchase barriers",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "customer-journey",
+      "4ps",
+      "hypothesis",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "retail-inventory-turnover",
+    "title": "Retail inventory turnover and working capital",
+    "track": "consulting",
+    "category": "concept",
+    "tags": [
+      "quant",
+      "value-chain",
+      "cost-benefit",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "return-on-assets-and-equity",
+    "title": "Return on assets and return on equity",
+    "track": "consulting",
+    "category": "concept",
+    "tags": [
+      "quant",
+      "business-judgement",
+      "due-diligence"
+    ]
+  },
+  {
+    "slug": "roi-and-payback",
+    "title": "Return on investment and payback period",
+    "track": "consulting",
+    "category": "concept",
+    "tags": [
+      "quant",
+      "cost-benefit",
+      "break-even",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "sensory-shopping-experience",
+    "title": "The five senses in retail experience",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "customer-journey",
+      "hypothesis",
+      "creativity",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "sources-of-competitive-advantage",
+    "title": "Sources of sustainable competitive advantage",
+    "track": "consulting",
+    "category": "concept",
+    "tags": [
+      "business-judgement",
+      "hypothesis",
+      "due-diligence"
+    ]
+  },
+  {
+    "slug": "stp-marketing",
+    "title": "Segmentation, targeting and positioning (STP)",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "business-judgement",
+      "structuring",
+      "product-sense",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "structured-brainstorming",
+    "title": "Structured brainstorming in cases",
+    "track": "consulting",
+    "category": "how-to",
+    "tags": [
+      "creativity",
+      "structuring",
+      "prioritisation",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "swot-analysis",
+    "title": "SWOT analysis",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "swot",
+      "structuring",
+      "business-judgement",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "synthesising-a-recommendation",
+    "title": "Synthesising a case recommendation",
+    "track": "consulting",
+    "category": "how-to",
+    "tags": [
+      "synthesis",
+      "prioritisation",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "value-chain-mapping",
+    "title": "Mapping a business value chain",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "value-chain",
+      "root-cause-tree",
+      "structuring",
+      "hypothesis"
+    ]
+  },
+  {
+    "slug": "vrio-framework",
+    "title": "VRIO resource analysis",
+    "track": "consulting",
+    "category": "framework",
+    "tags": [
+      "business-judgement",
+      "structuring",
+      "hypothesis"
+    ]
+  },
+  {
+    "slug": "aarrr-growth-metrics",
+    "title": "AARRR growth metrics",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "aarrr",
+      "funnel",
+      "metrics-definition",
+      "quant"
+    ]
+  },
+  {
+    "slug": "ab-testing",
+    "title": "A/B testing product changes",
+    "track": "pm",
+    "category": "how-to",
+    "tags": [
+      "hypothesis",
+      "quant",
+      "metrics-definition",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "affinity-mapping",
+    "title": "Affinity mapping for user research",
+    "track": "pm",
+    "category": "how-to",
+    "tags": [
+      "structuring",
+      "product-sense",
+      "synthesis",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "agentic-ai-workflows",
+    "title": "Agentic AI and workflow design",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "structuring",
+      "hypothesis",
+      "business-judgement",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "agile-delivery",
+    "title": "Agile and sequential product delivery",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "structuring",
+      "prioritisation",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "ai-cost-per-resolved-task",
+    "title": "AI cost per resolved task",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "unit-economics",
+      "quant",
+      "metrics-definition",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "ai-evaluations",
+    "title": "AI product evaluations",
+    "track": "pm",
+    "category": "how-to",
+    "tags": [
+      "hypothesis",
+      "metrics-definition",
+      "business-judgement",
+      "quant"
+    ]
+  },
+  {
+    "slug": "ai-guardrails-human-review",
+    "title": "AI guardrails and human review",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "product-sense",
+      "business-judgement",
+      "metrics-definition",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "ai-model-selection",
+    "title": "Choosing AI models for product tasks",
+    "track": "pm",
+    "category": "how-to",
+    "tags": [
+      "business-judgement",
+      "prioritisation",
+      "hypothesis",
+      "unit-economics"
+    ]
+  },
+  {
+    "slug": "api-interaction-patterns",
+    "title": "APIs and real-time interaction patterns",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "structuring",
+      "product-sense",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "augmented-virtual-reality",
+    "title": "Augmented and virtual reality products",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "product-sense",
+      "business-judgement",
+      "cost-benefit",
+      "metrics-definition"
+    ]
+  },
+  {
+    "slug": "blockchain-use-cases",
+    "title": "Assessing blockchain use cases",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "business-judgement",
+      "structuring",
+      "cost-benefit",
+      "product-sense"
+    ]
+  },
+  {
+    "slug": "brand-lift-studies",
+    "title": "Brand lift studies",
+    "track": "pm",
+    "category": "how-to",
+    "tags": [
+      "quant",
+      "metrics-definition",
+      "hypothesis",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "circles-product-design",
+    "title": "CIRCLES for product design",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "product-sense",
+      "structuring",
+      "clarifying-questions",
+      "creativity",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "cloud-service-models",
+    "title": "Cloud service models and trade-offs",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "business-judgement",
+      "cost-benefit",
+      "quant",
+      "product-sense"
+    ]
+  },
+  {
+    "slug": "counter-metrics-and-guardrails",
+    "title": "Counter metrics and experiment guardrails",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "metrics-definition",
+      "business-judgement",
+      "hypothesis",
+      "quant"
+    ]
+  },
+  {
+    "slug": "customer-journey-5es",
+    "title": "Customer journeys with the 5Es",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "customer-journey",
+      "product-sense",
+      "hypothesis",
+      "metrics-definition"
+    ]
+  },
+  {
+    "slug": "database-selection",
+    "title": "Database types and transactions",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "structuring",
+      "product-sense",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "design-thinking",
+    "title": "Design thinking for product discovery",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "product-sense",
+      "customer-journey",
+      "creativity",
+      "hypothesis",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "developer-tools-time-to-value",
+    "title": "Developer tools and time to value",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "metrics-definition",
+      "product-sense",
+      "customer-journey",
+      "quant"
+    ]
+  },
+  {
+    "slug": "digital-advertising-metrics",
+    "title": "Digital advertising funnel metrics",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "funnel",
+      "quant",
+      "metrics-definition",
+      "unit-economics"
+    ]
+  },
+  {
+    "slug": "digital-estimation-benchmarks",
+    "title": "Digital guesstimate benchmarks and assumptions",
+    "track": "pm",
+    "category": "how-to",
+    "tags": [
+      "market-sizing",
+      "estimation",
+      "quant",
+      "metrics-definition"
+    ]
+  },
+  {
+    "slug": "ecommerce-perfect-order-rate",
+    "title": "E-commerce perfect order rate",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "metrics-definition",
+      "quant",
+      "customer-journey",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "edtech-learning-outcome-funnel",
+    "title": "EdTech learning engagement and outcomes",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "funnel",
+      "metrics-definition",
+      "product-sense",
+      "quant"
+    ]
+  },
+  {
+    "slug": "food-delivery-coordination",
+    "title": "Food delivery preparation and dispatch coordination",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "customer-journey",
+      "metrics-definition",
+      "quant",
+      "hypothesis"
+    ]
+  },
+  {
+    "slug": "go-to-market-launch-plan",
+    "title": "Go-to-market launch planning",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "structuring",
+      "product-sense",
+      "business-judgement",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "healthtech-appointment-completion",
+    "title": "Digital appointment completion and follow-up",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "customer-journey",
+      "metrics-definition",
+      "quant",
+      "product-sense"
+    ]
+  },
+  {
+    "slug": "heart-metrics",
+    "title": "HEART user experience metrics",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "metrics-definition",
+      "product-sense",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "hook-model",
+    "title": "The Hook model of repeat engagement",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "product-sense",
+      "customer-journey",
+      "metrics-definition"
+    ]
+  },
+  {
+    "slug": "ice-prioritisation",
+    "title": "ICE scoring for product ideas",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "prioritisation",
+      "quant",
+      "hypothesis"
+    ]
+  },
+  {
+    "slug": "internet-of-things",
+    "title": "Internet of Things product design",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "product-sense",
+      "cost-benefit",
+      "metrics-definition",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "jobs-to-be-done",
+    "title": "Jobs to be done",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "product-sense",
+      "hypothesis",
+      "creativity"
+    ]
+  },
+  {
+    "slug": "kano-model",
+    "title": "The Kano model of customer satisfaction",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "product-sense",
+      "prioritisation",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "language-model-fundamentals",
+    "title": "Large language models and tokens",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "product-sense",
+      "business-judgement",
+      "hypothesis"
+    ]
+  },
+  {
+    "slug": "language-model-sampling",
+    "title": "Language model sampling parameters",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "hypothesis",
+      "product-sense",
+      "metrics-definition",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "low-code-prototyping",
+    "title": "Low-code and no-code product development",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "prioritisation",
+      "business-judgement",
+      "product-sense",
+      "cost-benefit"
+    ]
+  },
+  {
+    "slug": "machine-learning-training",
+    "title": "Machine learning training and evaluation",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "hypothesis",
+      "quant",
+      "metrics-definition",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "marketing-channel-funnel",
+    "title": "Choosing marketing channels across the funnel",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "funnel",
+      "product-sense",
+      "metrics-definition",
+      "quant"
+    ]
+  },
+  {
+    "slug": "metric-segmentation",
+    "title": "Segmenting metrics and detecting mix shifts",
+    "track": "pm",
+    "category": "how-to",
+    "tags": [
+      "metrics-definition",
+      "quant",
+      "hypothesis",
+      "root-cause-tree"
+    ]
+  },
+  {
+    "slug": "minimum-viable-product",
+    "title": "Minimum viable products (MVPs)",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "hypothesis",
+      "prioritisation",
+      "product-sense"
+    ]
+  },
+  {
+    "slug": "model-context-protocol",
+    "title": "Model Context Protocol (MCP)",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "product-sense",
+      "structuring",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "moscow-prioritisation",
+    "title": "MoSCoW release prioritisation",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "prioritisation",
+      "structuring",
+      "product-sense"
+    ]
+  },
+  {
+    "slug": "north-star-metrics",
+    "title": "Choosing a North Star metric",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "metrics-definition",
+      "product-sense",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "objectives-key-results-and-kpis",
+    "title": "Objectives, key results and KPIs",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "metrics-definition",
+      "product-sense",
+      "quant",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "payment-transaction-funnel",
+    "title": "Digital payment onboarding and transaction success",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "funnel",
+      "metrics-definition",
+      "product-sense",
+      "quant"
+    ]
+  },
+  {
+    "slug": "platform-network-effects",
+    "title": "Network effects and platform growth",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "business-judgement",
+      "product-sense",
+      "metrics-definition",
+      "hypothesis"
+    ]
+  },
+  {
+    "slug": "precision-recall-thresholds",
+    "title": "Precision, recall and decision thresholds",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "quant",
+      "metrics-definition",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "product-guesstimate-approach",
+    "title": "Structuring product guesstimates",
+    "track": "pm",
+    "category": "how-to",
+    "tags": [
+      "estimation",
+      "market-sizing",
+      "structuring",
+      "quant",
+      "clarifying-questions"
+    ]
+  },
+  {
+    "slug": "product-journey-mapping",
+    "title": "Mapping customer journeys from evidence",
+    "track": "pm",
+    "category": "how-to",
+    "tags": [
+      "customer-journey",
+      "product-sense",
+      "hypothesis",
+      "prioritisation",
+      "metrics-definition"
+    ]
+  },
+  {
+    "slug": "product-led-and-sales-led-growth",
+    "title": "Product-led and sales-led growth",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "business-judgement",
+      "product-sense",
+      "funnel",
+      "unit-economics"
+    ]
+  },
+  {
+    "slug": "product-life-cycle",
+    "title": "Product life cycle",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "product-sense",
+      "business-judgement",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "product-monetisation-models",
+    "title": "Subscription, freemium and usage-based pricing",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "unit-economics",
+      "product-sense",
+      "business-judgement",
+      "quant"
+    ]
+  },
+  {
+    "slug": "product-positioning",
+    "title": "Product positioning and value proposition",
+    "track": "pm",
+    "category": "how-to",
+    "tags": [
+      "product-sense",
+      "business-judgement",
+      "synthesis"
+    ]
+  },
+  {
+    "slug": "product-pricing",
+    "title": "Product pricing decisions",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "unit-economics",
+      "business-judgement",
+      "quant",
+      "product-sense"
+    ]
+  },
+  {
+    "slug": "product-requirements-document",
+    "title": "Product requirements documents (PRDs)",
+    "track": "pm",
+    "category": "how-to",
+    "tags": [
+      "structuring",
+      "product-sense",
+      "metrics-definition"
+    ]
+  },
+  {
+    "slug": "product-trust",
+    "title": "Security, resilience and product governance",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "business-judgement",
+      "product-sense",
+      "prioritisation",
+      "metrics-definition"
+    ]
+  },
+  {
+    "slug": "prompt-engineering",
+    "title": "Prompt engineering for AI features",
+    "track": "pm",
+    "category": "how-to",
+    "tags": [
+      "structuring",
+      "hypothesis",
+      "product-sense",
+      "metrics-definition"
+    ]
+  },
+  {
+    "slug": "quick-commerce-order-economics",
+    "title": "Quick commerce contribution per order",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "unit-economics",
+      "quant",
+      "product-sense",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "recommender-systems",
+    "title": "Recommender systems and cold starts",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "product-sense",
+      "metrics-definition",
+      "hypothesis",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "retrieval-augmented-generation",
+    "title": "Retrieval-augmented generation (RAG)",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "product-sense",
+      "hypothesis",
+      "metrics-definition",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "rice-prioritisation",
+    "title": "RICE feature prioritisation",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "prioritisation",
+      "quant",
+      "product-sense"
+    ]
+  },
+  {
+    "slug": "ride-hailing-marketplace-matching",
+    "title": "Ride-hailing matching and driver utilisation",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "metrics-definition",
+      "quant",
+      "hypothesis",
+      "product-sense"
+    ]
+  },
+  {
+    "slug": "root-cause-analysis",
+    "title": "Root cause analysis for product metrics",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "root-cause-tree",
+      "funnel",
+      "hypothesis",
+      "metrics-definition",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "saas-recurring-revenue",
+    "title": "SaaS recurring revenue and net retention",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "metrics-definition",
+      "unit-economics",
+      "quant",
+      "product-sense"
+    ]
+  },
+  {
+    "slug": "scaling-and-traffic",
+    "title": "Scaling, load balancing and content delivery",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "quant",
+      "estimation",
+      "structuring",
+      "business-judgement"
+    ]
+  },
+  {
+    "slug": "streaming-playback-quality",
+    "title": "Streaming playback quality and engagement",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "metrics-definition",
+      "quant",
+      "hypothesis",
+      "product-sense"
+    ]
+  },
+  {
+    "slug": "system-reliability-metrics",
+    "title": "System reliability and performance metrics",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "metrics-definition",
+      "quant",
+      "business-judgement",
+      "prioritisation"
+    ]
+  },
+  {
+    "slug": "telecom-arpu-and-churn",
+    "title": "Telecom ARPU and subscriber churn",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "metrics-definition",
+      "unit-economics",
+      "quant",
+      "hypothesis"
+    ]
+  },
+  {
+    "slug": "travel-booking-conversion",
+    "title": "Travel booking conversion and refund experience",
+    "track": "pm",
+    "category": "concept",
+    "tags": [
+      "metrics-definition",
+      "funnel",
+      "quant",
+      "product-sense"
+    ]
+  },
+  {
+    "slug": "two-sided-platform-pricing",
+    "title": "Pricing a multi-sided platform",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "unit-economics",
+      "quant",
+      "business-judgement",
+      "hypothesis"
+    ]
+  },
+  {
+    "slug": "usability-heuristics",
+    "title": "Usability heuristics",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "product-sense",
+      "customer-journey",
+      "prioritisation",
+      "hypothesis"
+    ]
+  },
+  {
+    "slug": "user-personas",
+    "title": "Research-backed user personas",
+    "track": "pm",
+    "category": "how-to",
+    "tags": [
+      "product-sense",
+      "prioritisation",
+      "clarifying-questions"
+    ]
+  },
+  {
+    "slug": "user-stories",
+    "title": "Writing user stories",
+    "track": "pm",
+    "category": "how-to",
+    "tags": [
+      "product-sense",
+      "structuring",
+      "synthesis"
+    ]
+  },
+  {
+    "slug": "value-effort-matrix",
+    "title": "The value-effort prioritisation matrix",
+    "track": "pm",
+    "category": "framework",
+    "tags": [
+      "prioritisation",
+      "business-judgement",
+      "product-sense"
+    ]
+  }
+]
